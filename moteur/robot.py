@@ -14,6 +14,9 @@ def trier(lignes, maintenant):
     return [i for d, i in dus if d <= maintenant <= d + RETARD_MAX], [i for d, i in dus if maintenant > d + RETARD_MAX]
 
 def verifier():
+    j = os.environ.get("CESTDU_IG_JETON", "").strip()
+    if not j: raise SystemExit("Secret CESTDU_IG_JETON absent ou vide : vérifier son nom exact dans GitHub")
+    if len(j.split()) > 1 or not j.isascii(): raise SystemExit("Le secret contient autre chose que le jeton (espace, retour à la ligne ou accent)")
     nom = publier.compte()["username"]
     if nom != COMPTE: raise SystemExit(f"Le jeton appartient à « {nom} », pas à « {COMPTE} »")
     print("Jeton valide, compte", nom); base = os.environ["CESTDU_URL_MEDIAS"].rstrip("/"); videos = os.environ.get("CESTDU_URL_VIDEOS", base).rstrip("/"); ko = 0
@@ -40,4 +43,8 @@ def main():
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf8")
-    verifier() if "--verifier" in sys.argv else main()
+    try: verifier() if "--verifier" in sys.argv else main()
+    except (Exception, SystemExit) as e:  # cause affichée dans le résumé GitHub, sans le jeton
+        if isinstance(e, SystemExit) and not isinstance(e.code, str): raise
+        t = f"{type(e).__name__} : {e}".replace(os.environ.get("CESTDU_IG_JETON", "").strip() or "\0", "***").replace("\n", " ")
+        print(f"::error::{t}"); sys.exit(1)

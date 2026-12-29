@@ -25,7 +25,7 @@ def noter(i, statut, lien=""):
 
 def appel(chemin, methode="POST", **p):
     req = urllib.request.Request(f"{API}/{chemin}" + ("" if methode == "POST" else "?" + urllib.parse.urlencode(p)), method=methode,
-        data=urllib.parse.urlencode(p).encode() if methode == "POST" else None, headers={"Authorization": f"Bearer {os.environ['CESTDU_IG_JETON']}"})
+        data=urllib.parse.urlencode(p).encode() if methode == "POST" else None, headers={"Authorization": f"Bearer {os.environ['CESTDU_IG_JETON'].strip()}"})
     try:
         with urllib.request.urlopen(req, timeout=60) as r: return json.load(r)
     except urllib.error.HTTPError as e:  # le message d'Instagram, jamais le jeton
