@@ -17,6 +17,10 @@ def verifier():
     j = os.environ.get("CESTDU_IG_JETON", "").strip()
     if not j: raise SystemExit("Secret CESTDU_IG_JETON absent ou vide : vérifier son nom exact dans GitHub")
     if len(j.split()) > 1 or not j.isascii(): raise SystemExit("Le secret contient autre chose que le jeton (espace, retour à la ligne ou accent)")
+    genre = ("jeton Facebook, il faut celui de la connexion Instagram" if j.startswith("EAA") else "chiffres seulement : c'est un identifiant" if j.isdigit()
+             else "clé secrète de l'application, pas un jeton" if len(j) == 32 and all(x in "0123456789abcdef" for x in j.lower())
+             else "" if j.startswith("IG") and len(j) > 100 else "jeton Instagram incomplet" if j.startswith("IG") else "ne commence pas par IG")
+    if genre: raise SystemExit(f"Mauvaise valeur dans CESTDU_IG_JETON : {genre}")
     nom = publier.compte()["username"]
     if nom != COMPTE: raise SystemExit(f"Le jeton appartient à « {nom} », pas à « {COMPTE} »")
     print("Jeton valide, compte", nom); base = os.environ["CESTDU_URL_MEDIAS"].rstrip("/"); videos = os.environ.get("CESTDU_URL_VIDEOS", base).rstrip("/"); ko = 0
