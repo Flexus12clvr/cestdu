@@ -1,0 +1,71 @@
+{
+ "id": "P31",
+ "sujet": "Hameçonnage : la banque rembourse d’abord",
+ "rubrique": "argent",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-06-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Un faux lien, un compte vidé ? La banque rembourse d’abord.",
+   "libelle": "DÉLAI POUR REMBOURSER",
+   "montant": "1 jour",
+   "note": "ouvrable, pour une opération **que vous n’avez pas autorisée**"
+  },
+  {
+   "type": "texte",
+   "titre": "« Vous avez été négligent. » Ça ne suffit plus pour refuser.",
+   "texte": [
+    "Le 15 octobre 2026, la **Cour de justice de l’Union européenne** a tranché : la banque rembourse, puis elle discute.",
+    "Elle peut ensuite vous poursuivre. Mais c’est **à elle de prouver** la négligence grave."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Dans l’heure",
+   "etapes": [
+    "Appelez la banque : **opposition**, et blocage de l’accès en ligne.",
+    "Signalez à la police ou à la gendarmerie, et gardez le **récépissé**.",
+    "Contestez **par écrit** chaque opération, avec la date et le montant."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nJe conteste l’opération de [montant] € du [date], que je n’ai pas autorisée.\nJe vous demande son remboursement immédiat, au plus tard à la fin du premier jour ouvrable suivant (article L133-18 du Code monétaire et financier ; CJUE, 15 octobre 2026).\n[Nom, n° de compte]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Vous avez **vous-même ordonné** le virement, sous la pression d’un faux conseiller : la décision ne couvre pas ce cas.",
+    "L’opération date de **plus de 13 mois**, ou 70 jours hors Espace économique européen.",
+    "La banque a un **soupçon sérieux** de fraude de votre part, et l’a signalé par écrit aux autorités."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Envoyez-le à vos parents ce soir.",
+   "texte": "Refus de la banque ? Le médiateur bancaire est l’étape suivante."
+  }
+ ],
+ "legende": "Hameçonnage : si un escroc a pris de l’argent sur votre compte sans votre autorisation, la banque doit rembourser au plus tard le jour ouvrable suivant. La Cour de justice de l’Union européenne l’a rappelé le 15 octobre 2026.\n\nElle peut ensuite vous réclamer la somme, mais elle devra prouver une négligence grave.\n\nAttention : un virement que vous avez ordonné vous-même, sous la pression d’un faux conseiller, n’est pas couvert par cette décision.\n\nEnvoyez-le à vos parents.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, actualité A19102 (02/11/2026) ; Service Public, fiche F31324.",
+ "hashtags": [
+  "#hameconnage",
+  "#arnaque",
+  "#banque",
+  "#fraude",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur le remboursement par la banque après un hameçonnage.",
+ "sources": [
+  {
+   "nom": "Service Public, actualité A19102 (02/11/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A19102"
+  },
+  {
+   "nom": "Service Public, fiche F31324",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31324"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "R06",
+ "sujet": "Frais bancaires : le relevé à vérifier",
+ "rubrique": "argent",
+ "objectif": "portée",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "scenes": [
+  {
+   "type": "couverture",
+   "titre": "Prélèvement rejeté : votre banque a pris combien ?",
+   "libelle": "LE MAXIMUM AUTORISÉ",
+   "montant": "20 €",
+   "note": "et **jamais plus** que la somme rejetée",
+   "duree": 3.8
+  },
+  {
+   "type": "bareme",
+   "titre": "Les autres plafonds",
+   "lignes": [
+    [
+     "Commission d’intervention",
+     "8 €"
+    ],
+    [
+     "Total de ces commissions, par mois",
+     "80 €"
+    ],
+    [
+     "Chèque rejeté, plus de 50 €",
+     "50 €"
+    ]
+   ],
+   "duree": 5.8
+  },
+  {
+   "type": "texte",
+   "titre": "Même prélèvement, rejeté deux fois ?",
+   "texte": [
+    "Une seule facturation. Sinon, la banque doit **rembourser**."
+   ],
+   "duree": 4.6
+  },
+  {
+   "type": "texte",
+   "titre": "Budget serré ?",
+   "texte": [
+    "Avec l’offre « client fragile » : **20 € par mois** au maximum, tous frais d’incident compris."
+   ],
+   "duree": 5
+  },
+  {
+   "type": "texte",
+   "titre": "Le message à copier est dans le carrousel.",
+   "texte": [
+    "Ouvrez votre dernier relevé."
+   ],
+   "tampon": true,
+   "duree": 3.8,
+   "tampon_xy": [
+    760,
+    1420
+   ]
+  }
+ ],
+ "legende": "Frais bancaires : pour un prélèvement rejeté, la banque ne peut pas prendre plus de 20 €, ni plus que la somme rejetée. Les commissions d’intervention sont limitées à 8 € par opération et 80 € par mois.\n\nLe même prélèvement facturé deux fois doit être remboursé.\n\nEnvoyez-le à quelqu’un qui finit le mois à découvert.\n\nInformation générale, vérifiée le 29/12/2026. Source : Service Public, fiche F18777 (18/12/2026).",
+ "hashtags": [
+  "#fraisbancaires",
+  "#banque",
+  "#decouvert",
+  "#budget",
+  "#cestdu"
+ ],
+ "alt": "Vidéo : plafonds des frais bancaires en cas de prélèvement ou de chèque rejeté.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F18777 (18/12/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18777"
+  }
+ ]
+}

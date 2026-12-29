@@ -1,0 +1,96 @@
+{
+ "id": "P25",
+ "sujet": "Frais bancaires : les plafonds",
+ "rubrique": "argent",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Votre banque vous prend des frais ? Il y a un plafond.",
+   "libelle": "COMMISSIONS D’INTERVENTION",
+   "montant": "80 €",
+   "note": "par mois au maximum, et **8 € par opération**"
+  },
+  {
+   "type": "bareme",
+   "titre": "Le maximum, incident par incident",
+   "lignes": [
+    [
+     "Prélèvement ou virement rejeté",
+     "20 €"
+    ],
+    [
+     "Chèque rejeté, jusqu’à 50 €",
+     "30 €"
+    ],
+    [
+     "Chèque rejeté, plus de 50 €",
+     "50 €"
+    ]
+   ],
+   "note": "Frais de rejet d’un prélèvement : jamais plus que la somme rejetée."
+  },
+  {
+   "type": "texte",
+   "titre": "Deux règles que l’on oublie",
+   "texte": [
+    "Le même prélèvement **rejeté plusieurs fois** ? Les frais ne se paient qu’une fois. Sinon, la banque rembourse.",
+    "Elle doit vous annoncer les frais **au moins 14 jours avant** de les prendre."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Budget fragile : le plafond tombe",
+   "lignes": [
+    [
+     "Client repéré comme fragile",
+     "25 €/mois"
+    ],
+    [
+     "Avec l’offre « client fragile »",
+     "20 €/mois"
+    ],
+    [
+     "Avec cette offre, sur l’année",
+     "200 €/an"
+    ]
+   ],
+   "note": "L’offre doit vous être proposée. Vous pouvez la refuser."
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nMon compte n° [numéro] a été débité de [montant] € de frais d’incident en [mois].\nCes frais dépassent les plafonds réglementaires, ou concernent un même prélèvement déjà facturé.\nMerci de me rembourser la différence et de m’indiquer si je peux bénéficier de l’offre « client fragile ».\n[Nom]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Les frais restent **sous le plafond** : ils sont dus, même s’ils piquent.",
+    "Il s’agit d’**agios**, les intérêts du découvert : ils se calculent à part.",
+    "Vous parlez de la **cotisation de carte ou de compte** : ce n’est pas un incident."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Ouvrez votre dernier relevé. Additionnez.",
+   "texte": "Les frais annoncés figurent en général à la fin, dans une rubrique à part."
+  }
+ ],
+ "legende": "Frais bancaires : vos commissions d’intervention ne peuvent pas dépasser 8 € par opération et 80 € par mois. Un prélèvement rejeté coûte 20 € au maximum.\n\nSi le même prélèvement est présenté plusieurs fois, la banque ne doit pas refacturer. Si elle l’a fait, elle doit rembourser.\n\nBudget serré ? Demandez l’offre « client fragile » : 20 € par mois au maximum.\n\nEnregistrez-le avant d’ouvrir votre prochain relevé.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F18777 (18/12/2026).",
+ "hashtags": [
+  "#fraisbancaires",
+  "#banque",
+  "#decouvert",
+  "#budget",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur les plafonds des frais bancaires en cas d’incident de paiement.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F18777 (18/12/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18777"
+  }
+ ]
+}

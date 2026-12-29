@@ -1,0 +1,76 @@
+{
+ "id": "P33",
+ "sujet": "Assurance de prêt : en changer",
+ "rubrique": "contrats",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Un crédit immobilier ? Son assurance se change.",
+   "libelle": "QUAND ?",
+   "montant": "Toujours",
+   "note": "**à tout moment** après la signature du prêt"
+  },
+  {
+   "type": "texte",
+   "titre": "La banque a le droit de vérifier. Pas de vous retenir.",
+   "texte": [
+    "Elle contrôle que le nouveau contrat offre le **même niveau de garantie**.",
+    "Si elle refuse, elle doit écrire **pourquoi**, et ce qui manque."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Dans cet ordre",
+   "etapes": [
+    "Demandez à la banque les **garanties exigées** : c’est la fiche personnalisée.",
+    "Faites établir un contrat **équivalent** par un autre assureur.",
+    "Envoyez-le à la banque. **Accord reçu**, l’ancien contrat s’arrête."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à la banque",
+   "texte": "Bonjour,\nJe demande la substitution de l’assurance de mon prêt n° [numéro] par le contrat ci-joint, aux garanties équivalentes (article L113-12-2 du Code des assurances).\nMerci de m’adresser votre accord et l’avenant sous 10 jours ouvrés, ou un refus motivé.\n[Nom]"
+  },
+  {
+   "type": "texte",
+   "titre": "Pas de questionnaire de santé, parfois.",
+   "texte": [
+    "L’assureur ne peut pas en demander si le crédit est de **200 000 € ou moins par assuré**, et remboursé **avant vos 60 ans**.",
+    "Une maladie passée ne bloque donc plus tout."
+   ]
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Les garanties sont **plus faibles** : la banque peut refuser.",
+    "Vous n’avez **pas encore son accord** : gardez l’ancienne assurance.",
+    "Le nouveau contrat **coûte plus cher** au total : comparez le coût complet, pas la mensualité."
+   ],
+   "titre": "Ne changez pas si…"
+  },
+  {
+   "type": "fin",
+   "titre": "Cherchez une ligne : coût total de l’assurance.",
+   "texte": "Elle figure dans votre offre de prêt. C’est elle qu’il faut comparer."
+  }
+ ],
+ "legende": "Assurance emprunteur : vous pouvez changer d’assurance de prêt immobilier à tout moment, même des années après la signature.\n\nLa banque peut seulement vérifier que les garanties sont équivalentes. Un refus doit être motivé. En cas d’accord, elle a 10 jours ouvrés pour modifier le contrat.\n\nNe résiliez rien avant d’avoir son accord.\n\nEnregistrez-le si vous remboursez un crédit immobilier.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F1671 (20/05/2025).",
+ "hashtags": [
+  "#assuranceemprunteur",
+  "#creditimmobilier",
+  "#pretimmobilier",
+  "#budget",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur le changement d’assurance de prêt immobilier à tout moment.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F1671 (20/05/2025)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1671"
+  }
+ ]
+}

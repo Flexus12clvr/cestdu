@@ -1,0 +1,75 @@
+{
+ "id": "P28",
+ "sujet": "Assurance auto : partir après 1 an",
+ "rubrique": "contrats",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-06-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Assurance auto trop chère ? Partez quand vous voulez.",
+   "libelle": "APRÈS LA PREMIÈRE ANNÉE",
+   "montant": "1 mois",
+   "note": "et le contrat s’arrête, **sans raison à donner**"
+  },
+  {
+   "type": "texte",
+   "titre": "Ne résiliez pas vous-même.",
+   "texte": [
+    "La voiture doit rester assurée **chaque jour**. C’est donc le **nouvel assureur** qui envoie la résiliation à l’ancien.",
+    "Vous signez chez lui, il s’occupe du reste."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Changer en trois gestes",
+   "etapes": [
+    "Comparez à **garanties égales** : franchise, vol, bris de glace, assistance.",
+    "Souscrivez chez le nouvel assureur, et **demandez-lui de résilier** l’ancien contrat.",
+    "Vérifiez que l’ancien vous **rembourse** la période déjà payée."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message au nouvel assureur",
+   "texte": "Bonjour,\nJe souhaite assurer mon véhicule [immatriculation] chez vous.\nMerci de résilier pour moi mon contrat n° [numéro] chez [assureur], souscrit depuis plus d’un an, et de garantir la continuité de ma couverture (article L113-15-2 du Code des assurances).\n[Nom]"
+  },
+  {
+   "type": "texte",
+   "titre": "Avant un an, c’est parfois possible.",
+   "texte": [
+    "Déménagement, mariage, changement de métier, retraite : si le **risque change**, vous avez **3 mois** pour demander.",
+    "Vous vendez la voiture ? Vous pouvez aussi résilier, avec 10 jours de préavis."
+   ]
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Votre contrat a **moins d’un an** et rien n’a changé.",
+    "C’est un contrat **professionnel**."
+   ],
+   "titre": "Il faudra attendre si…"
+  },
+  {
+   "type": "fin",
+   "titre": "À faire un dimanche, voiture au garage.",
+   "texte": "Notez la date de signature de votre contrat : c’est elle qui compte."
+  }
+ ],
+ "legende": "Résilier son assurance auto : après un an de contrat, c’est possible à tout moment, sans motif. La résiliation prend effet un mois après la demande.\n\nNe l’envoyez pas vous-même : c’est le nouvel assureur qui s’en charge, pour que la voiture reste couverte.\n\nLa période déjà payée vous est remboursée.\n\nEnregistrez-le pour votre prochain avis d’échéance.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F2659 (01/07/2023).",
+ "hashtags": [
+  "#assuranceauto",
+  "#voiture",
+  "#resiliation",
+  "#budget",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur la résiliation d’une assurance auto après un an de contrat.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F2659 (01/07/2023)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2659"
+  }
+ ]
+}

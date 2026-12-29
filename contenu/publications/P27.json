@@ -1,0 +1,85 @@
+{
+ "id": "P27",
+ "sujet": "Acompte sur salaire : un droit",
+ "rubrique": "argent",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Fin de mois difficile ? Demandez votre acompte.",
+   "libelle": "L’EMPLOYEUR DOIT ACCEPTER",
+   "montant": "50 %",
+   "note": "de votre **salaire mensuel**, dès le 15 du mois"
+  },
+  {
+   "type": "texte",
+   "titre": "Ce n’est pas une faveur. C’est du travail déjà fait.",
+   "texte": [
+    "À partir de la **deuxième quinzaine**, vous pouvez demander un acompte sur le mois en cours.",
+    "Il correspond à la **moitié** du salaire mensuel."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Acompte ou avance ?",
+   "lignes": [
+    [
+     "Acompte : heures déjà faites",
+     "Un droit"
+    ],
+    [
+     "Avance : heures à venir",
+     "Refus possible"
+    ],
+    [
+     "Deuxième acompte du mois",
+     "Refus possible"
+    ]
+   ],
+   "note": "Employez le bon mot dans votre demande : il change tout."
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nJe vous demande le versement d’un acompte sur mon salaire de [mois], correspondant à la moitié de ma rémunération mensuelle (article L3242-1 du Code du travail).\nMerci de me confirmer la date du virement.\n[Nom]"
+  },
+  {
+   "type": "texte",
+   "titre": "Et si le salaire n’arrive pas ?",
+   "texte": [
+    "Il doit tomber **chaque mois à la même période**. Le retard est une infraction, punie jusqu’à 2 250 € d’amende.",
+    "Écrivez, puis saisissez les prud’hommes : vous avez **3 ans**. Mais n’arrêtez pas de travailler."
+   ]
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Vous êtes **saisonnier, intermittent, intérimaire** ou travailleur à domicile : la règle est différente.",
+    "Nous sommes **avant le 15** du mois.",
+    "Vous avez **déjà eu** un acompte pour ce mois."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Envoyez-le à quelqu’un qui compte les jours.",
+   "texte": "L’acompte est déduit de la paie du mois : ce n’est pas un crédit."
+  }
+ ],
+ "legende": "Acompte sur salaire : à partir de la deuxième quinzaine du mois, un salarié mensualisé peut demander la moitié de son salaire. L’employeur ne peut pas refuser le premier acompte du mois.\n\nÀ ne pas confondre avec une avance, qui paie des heures pas encore faites et peut être refusée.\n\nEnvoyez-le à quelqu’un pour qui la fin de mois est longue.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F2308 (24/10/2025).",
+ "hashtags": [
+  "#salaire",
+  "#acompte",
+  "#droitdutravail",
+  "#budget",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur le droit à un acompte sur salaire à partir du 15 du mois.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F2308 (24/10/2025)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2308"
+  }
+ ]
+}

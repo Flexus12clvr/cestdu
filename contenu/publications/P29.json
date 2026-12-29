@@ -1,0 +1,94 @@
+{
+ "id": "P29",
+ "sujet": "Bonus réparation : la remise en caisse",
+ "rubrique": "achats",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-04-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "En panne ? Une partie de la réparation est payée.",
+   "libelle": "REMISE SUR UN TÉLÉVISEUR",
+   "montant": "60 €",
+   "note": "**tout de suite en caisse**, sans dossier"
+  },
+  {
+   "type": "bareme",
+   "titre": "Combien sur chaque appareil ?",
+   "lignes": [
+    [
+     "Lave-vaisselle",
+     "50 €"
+    ],
+    [
+     "Ordinateur portable",
+     "50 €"
+    ],
+    [
+     "Aspirateur",
+     "40 €"
+    ],
+    [
+     "Téléphone",
+     "25 €"
+    ],
+    [
+     "Machine à café",
+     "15 €"
+    ]
+   ],
+   "note": "Montants relevés sur paris.fr, page du 09/11/2026."
+  },
+  {
+   "type": "texte",
+   "titre": "Même pour un pull troué.",
+   "texte": [
+    "Réparer un trou ou une déchirure donne **7 €** de remise. Le bonus textile est limité à **60 %** du prix.",
+    "La réparation est ensuite **garantie 3 mois**."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Comment l’avoir",
+   "etapes": [
+    "Cherchez un réparateur **agréé** près de chez vous : la carte est sur le site Longue vie aux objets.",
+    "Demandez, avant le devis : « Appliquez-vous le **bonus réparation** ? »",
+    "Vérifiez que la remise apparaît **sur la facture**."
+   ]
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "L’appareil est **encore sous garantie** : la réparation est déjà gratuite.",
+    "Le réparateur **n’est pas agréé**.",
+    "C’est de la **lingerie, du cuir ou de la fourrure** : ces vêtements sont exclus.",
+    "La réparation coûte **trop peu** : un prix minimum existe pour certains appareils."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Envoyez-le avant qu’on ne jette quelque chose.",
+   "texte": "Le tiroir aux appareils en panne mérite un tri ce week-end."
+  }
+ ],
+ "legende": "Bonus réparation : une remise immédiate en caisse quand vous faites réparer un appareil ou un vêtement chez un réparateur agréé. 60 € sur un téléviseur, 50 € sur un lave-vaisselle, 25 € sur un téléphone, 7 € pour un vêtement troué.\n\nAucun dossier à remplir : c’est le réparateur qui s’en charge.\n\nVotre appareil est encore sous garantie ? La réparation est déjà gratuite.\n\nEnvoyez-le à quelqu’un qui allait racheter.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Ville de Paris, bonus réparation (09/11/2026) ; justice.fr, fonds réparation (11/07/2025).",
+ "hashtags": [
+  "#bonusreparation",
+  "#reparer",
+  "#electromenager",
+  "#antigaspi",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur les montants du bonus réparation par appareil.",
+ "sources": [
+  {
+   "nom": "Ville de Paris, bonus réparation (09/11/2026)",
+   "url": "https://www.paris.fr/pages/avant-de-jeter-pensez-au-bonus-reparation-30758"
+  },
+  {
+   "nom": "justice.fr, fonds réparation (11/07/2025)",
+   "url": "https://www.justice.fr/fiche/bonus-reparation-faire-beneficier-clients"
+  }
+ ]
+}

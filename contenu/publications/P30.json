@@ -1,0 +1,76 @@
+{
+ "id": "P30",
+ "sujet": "Logement indécent : exiger les travaux",
+ "rubrique": "logement",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Moisissures, chauffage en panne ? Votre logement doit être décent.",
+   "libelle": "LE PROPRIÉTAIRE A",
+   "montant": "2 mois",
+   "note": "pour répondre à votre **mise en demeure**, avant le juge"
+  },
+  {
+   "type": "texte",
+   "titre": "Décent, ça veut dire quoi ?",
+   "texte": [
+    "Une pièce d’au moins **9 m²** ou 20 m³, un chauffage qui marche, de l’eau chaude, une électricité sûre, une aération suffisante.",
+    "Ni **infiltrations**, ni rats, ni cafards, ni puces de lit."
+   ]
+  },
+  {
+   "type": "texte",
+   "titre": "Classé G ? La location est interdite.",
+   "texte": [
+    "Pour un bail signé, renouvelé ou reconduit **entre 2025 et 2027**, le logement doit être classé de A à F.",
+    "Demandez le diagnostic de performance énergétique."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Dans l’ordre",
+   "etapes": [
+    "Photos, puis **lettre recommandée** qui liste les défauts.",
+    "Signalez le logement sur **Signal Logement**, un service de l’État.",
+    "Pas d’accord ? Mise en demeure, puis le **juge** après 2 mois. La conciliation est gratuite."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nLe logement que je loue au [adresse] présente les défauts suivants : [liste]. Il n’est pas décent au sens de l’article 6 de la loi du 6 juillet 1989.\nJe vous mets en demeure de réaliser les travaux et de m’en indiquer les dates.\nSans réponse sous 2 mois, je saisirai le juge.\n[Nom]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "**Ne cessez jamais de payer le loyer** de vous-même. Seul un juge peut le réduire ou le suspendre.",
+    "Un défaut d’**entretien courant** peut être à votre charge.",
+    "Outre-mer, les critères d’**énergie** sont différents."
+   ],
+   "titre": "Le piège à éviter"
+  },
+  {
+   "type": "fin",
+   "titre": "Envoyez-le à quelqu’un qui dort en manteau.",
+   "texte": "Un juge peut fixer les travaux, le délai, et baisser le loyer en attendant."
+  }
+ ],
+ "legende": "Logement indécent : humidité, chauffage en panne, nuisibles, électricité dangereuse… le propriétaire doit remettre le logement en état.\n\nÉcrivez en recommandé, signalez sur Signal Logement, puis mettez en demeure. Après 2 mois sans solution, vous pouvez saisir le juge.\n\nSurtout, n’arrêtez pas de payer le loyer de vous-même.\n\nEnvoyez-le à quelqu’un qui vit avec des moisissures.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F2042 (21/03/2025).",
+ "hashtags": [
+  "#logementindecent",
+  "#locataire",
+  "#location",
+  "#moisissures",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur les recours du locataire quand le logement n’est pas décent.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F2042 (21/03/2025)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2042"
+  }
+ ]
+}

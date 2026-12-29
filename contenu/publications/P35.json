@@ -1,0 +1,89 @@
+{
+ "id": "P35",
+ "sujet": "Refus d’embarquement : l’indemnité",
+ "rubrique": "transports",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Avion trop plein, vous restez au sol ? On vous doit de l’argent.",
+   "libelle": "INDEMNITÉ PAR PASSAGER",
+   "montant": "600 €",
+   "note": "au maximum, **selon la distance**"
+  },
+  {
+   "type": "bareme",
+   "titre": "Votre vol, votre montant",
+   "lignes": [
+    [
+     "1 500 km ou moins",
+     "250 €"
+    ],
+    [
+     "1 500 à 3 500 km",
+     "400 €"
+    ],
+    [
+     "Plus de 3 500 km dans l’UE",
+     "400 €"
+    ],
+    [
+     "Plus de 3 500 km hors UE",
+     "600 €"
+    ]
+   ],
+   "note": "Moitié moins si un autre vol vous fait arriver avec peu de retard."
+  },
+  {
+   "type": "texte",
+   "titre": "En plus du prochain vol. Pas à la place.",
+   "texte": [
+    "La compagnie doit aussi vous proposer un **autre vol**, avec repas et hôtel si besoin.",
+    "Vous renoncez à partir ? Le billet est **remboursé sous 7 jours**, et l’indemnité reste due."
+   ]
+  },
+  {
+   "type": "texte",
+   "titre": "Ne levez pas la main trop vite.",
+   "texte": [
+    "La compagnie cherche des **volontaires** ? Si vous acceptez, vous perdez l’indemnité prévue par la loi.",
+    "Vous n’avez que ce que vous négociez : comparez avec le barème."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nLe [date], l’embarquement sur le vol [numéro] m’a été refusé faute de place, malgré une réservation confirmée.\nJe demande l’indemnité de [montant] € par passager prévue aux articles 4 et 7 du règlement (CE) n° 261/2004.\n[Nom, n° de réservation]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Vous étiez **volontaire** pour laisser votre place.",
+    "Vous veniez d’un pays **hors d’Europe** avec une compagnie non européenne.",
+    "Le passager voyageait **gratuitement**, comme un bébé sur les genoux."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "À garder dans le téléphone, avec le billet.",
+   "texte": "Demandez au comptoir le document qui explique vos droits : la compagnie doit le remettre."
+  }
+ ],
+ "legende": "Surbooking : si la compagnie vous refuse l’embarquement faute de place, elle vous doit de 250 à 600 € par passager, selon la distance.\n\nCette indemnité s’ajoute au vol de remplacement ou au remboursement du billet. Elle peut être réduite de moitié si vous arrivez avec peu de retard.\n\nVolontaire pour laisser votre place ? Vous n’aurez que ce que vous aurez négocié.\n\nEnvoyez-le à la personne avec qui vous partez.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F11001 (01/03/2024).",
+ "hashtags": [
+  "#surbooking",
+  "#avion",
+  "#voyage",
+  "#droitspassagers",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur l’indemnité due en cas de refus d’embarquement pour surréservation.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F11001 (01/03/2024)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11001"
+  }
+ ]
+}

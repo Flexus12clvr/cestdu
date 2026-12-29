@@ -1,0 +1,83 @@
+{
+ "id": "P36",
+ "sujet": "Conciliateur de justice : gratuit",
+ "rubrique": "contrats",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Un litige qui traîne ? Quelqu’un peut s’en mêler. Gratuitement.",
+   "libelle": "PRIX DU CONCILIATEUR",
+   "montant": "0 €",
+   "note": "c’est un **auxiliaire de justice bénévole**"
+  },
+  {
+   "type": "texte",
+   "titre": "Il écoute les deux. Il propose une issue.",
+   "texte": [
+    "Le conciliateur de justice est **neutre**. Il entend chacun, ensemble ou séparément, et peut se déplacer.",
+    "Personne n’est obligé d’accepter sa solution."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Avant le tribunal, c’est souvent obligatoire",
+   "lignes": [
+    [
+     "Somme réclamée",
+     "5 000 € ou moins"
+    ],
+    [
+     "Trouble du voisinage",
+     "Oui aussi"
+    ]
+   ],
+   "note": "Il faut avoir tenté un accord amiable : conciliateur, médiateur ou procédure participative. Sinon, le juge peut refuser d’examiner la demande."
+  },
+  {
+   "type": "etapes",
+   "titre": "Le saisir",
+   "etapes": [
+    "Trouvez la permanence sur le site des **Conciliateurs de France**.",
+    "Racontez les faits **par écrit**, avec les preuves.",
+    "Venez **accompagné** si vous le souhaitez."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message au conciliateur",
+   "texte": "Bonjour,\nJe souhaite une conciliation avec [nom, adresse].\nLes faits : [résumé daté, en cinq lignes].\nCe que je demande : [somme ou action précise].\nVous trouverez ci-joint le contrat, les échanges et les photos.\n[Nom, téléphone]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Le litige vous oppose à **l’administration** : voyez le Défenseur des droits.",
+    "C’est un **divorce, une pension** ou la garde d’un enfant.",
+    "C’est une affaire **pénale**."
+   ],
+   "titre": "Il n’intervient pas si…"
+  },
+  {
+   "type": "fin",
+   "titre": "Un conflit en cours ? Commencez par là.",
+   "texte": "Dépôt de garantie, artisan, voisin : ce sont ses sujets de tous les jours."
+  }
+ ],
+ "legende": "Conciliateur de justice : il est gratuit, neutre, et il règle les petits litiges sans procès : voisin, artisan, propriétaire, achat.\n\nPour une somme de 5 000 € ou moins, une tentative amiable est en général obligatoire avant de saisir le tribunal.\n\nPréparez un résumé daté et vos preuves, puis trouvez une permanence près de chez vous.\n\nEnregistrez-le : vous en aurez besoin un jour.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F1736 (01/09/2025).",
+ "hashtags": [
+  "#conciliateur",
+  "#litige",
+  "#voisinage",
+  "#droitsconso",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur le conciliateur de justice, gratuit et souvent obligatoire avant le tribunal.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F1736 (01/09/2025)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1736"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "id": "P26",
+ "sujet": "Garagiste : pas de travaux sans accord",
+ "rubrique": "achats",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Le garage a fait des travaux en plus ? Sans accord, pas de facture.",
+   "libelle": "SANS VOTRE ACCORD",
+   "montant": "0 €",
+   "note": "pour les réparations **que vous n’avez pas acceptées**"
+  },
+  {
+   "type": "texte",
+   "titre": "Un imprévu ? Il doit vous appeler d’abord.",
+   "texte": [
+    "Pendant la réparation, le garagiste découvre autre chose : il doit **toujours demander votre accord** avant.",
+    "Sinon, vous pouvez **refuser de payer** ces travaux."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Avant de laisser les clés",
+   "etapes": [
+    "Demandez un **ordre de réparation**. Le garagiste ne peut pas vous le refuser.",
+    "Vérifiez : travaux exacts, coût probable, délai, kilométrage.",
+    "Signez, et **gardez votre exemplaire** : c’est votre preuve."
+   ]
+  },
+  {
+   "type": "texte",
+   "titre": "Moins cher : la pièce d’occasion",
+   "texte": [
+    "Le garagiste doit vous permettre d’opter pour des **pièces issues de l’économie circulaire**.",
+    "Demandez les deux prix : pièce neuve, pièce d’occasion."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nLa facture n° [numéro] du [date] comprend [travaux], pour [montant] €.\nJe n’ai pas donné mon accord pour ces travaux, absents de l’ordre de réparation signé le [date].\nMerci de m’adresser une facture corrigée.\n[Nom, immatriculation]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Relisez ce que vous avez **signé** : un devis ou un ordre de réparation qui prévoit ces travaux vous engage.",
+    "Vous avez pu **donner votre accord** au téléphone. Au-delà de 1 500 €, la preuve doit être écrite et signée.",
+    "Attention : le garagiste peut **garder la voiture** tant que la facture n’est pas payée. Il faut parfois payer, puis contester."
+   ],
+   "titre": "Avant de refuser de payer"
+  },
+  {
+   "type": "fin",
+   "titre": "À relire avant de confier la voiture.",
+   "texte": "Un devis non signé ne vous engage pas. Votre silence non plus."
+  }
+ ],
+ "legende": "Facture de garage gonflée : si le garagiste a fait des travaux sans votre accord, vous pouvez refuser de les payer.\n\nLe bon réflexe : un ordre de réparation signé, avec les travaux et le coût probable. Il ne peut pas vous être refusé.\n\nPensez aussi à demander le prix avec une pièce d’occasion.\n\nEnregistrez-le avant la prochaine révision.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Institut national de la consommation, garagistes (31/07/2025).",
+ "hashtags": [
+  "#garagiste",
+  "#voiture",
+  "#reparationauto",
+  "#droitsconso",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur les travaux de garage réalisés sans l’accord du client.",
+ "sources": [
+  {
+   "nom": "Institut national de la consommation, garagistes (31/07/2025)",
+   "url": "https://www.inc-conso.fr/content/les-garagistes-en-20-questions-reponses"
+  }
+ ]
+}

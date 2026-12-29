@@ -1,0 +1,87 @@
+{
+ "id": "P32",
+ "sujet": "Stationnement : contester un forfait",
+ "rubrique": "transports",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-10-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Forfait de stationnement injuste ? Le compteur tourne.",
+   "libelle": "POUR CONTESTER",
+   "montant": "1 mois",
+   "note": "à partir de **l’avis de paiement**"
+  },
+  {
+   "type": "texte",
+   "titre": "Ce n’est pas une amende.",
+   "texte": [
+    "C’est un **forfait post-stationnement**, fixé par la commune. La contestation suit donc un autre chemin.",
+    "Vous aviez payé une partie ? Elle doit être **déduite**, si vous n’avez pas dépassé la durée maximale."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Deux étapes, dans l’ordre",
+   "etapes": [
+    "Sous 1 mois : un **recours préalable** (Rapo), à l’adresse écrite sur l’avis.",
+    "Refus, ou **1 mois sans réponse** : saisissez le Tribunal du stationnement payant, sous 1 mois.",
+    "La demande en ligne est **gratuite**."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nJe conteste le forfait post-stationnement n° [numéro] du [date], véhicule [immatriculation].\nMotif : [ticket valide, abonnement résident, véhicule vendu, carte mobilité inclusion…].\nVous trouverez l’avis, la carte grise et mes preuves.\nMerci de l’annuler.\n[Nom]"
+  },
+  {
+   "type": "bareme",
+   "titre": "Le délai pour payer, lui, continue",
+   "lignes": [
+    [
+     "Pour payer sans majoration",
+     "3 mois"
+    ],
+    [
+     "Majoration ensuite",
+     "+20 %"
+    ],
+    [
+     "Et au minimum",
+     "+50 €"
+    ]
+   ],
+   "note": "Le recours ne suspend pas ce délai."
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Vous étiez **mal garé** : c’est une contravention, avec une autre procédure.",
+    "Vous avez **oublié de payer** et n’avez pas de preuve contraire.",
+    "Votre **carte grise** n’était pas à jour : ne pas avoir reçu l’avis n’annule rien."
+   ],
+   "titre": "Ça ne marchera pas si…"
+  },
+  {
+   "type": "fin",
+   "titre": "Prenez le ticket en photo. À chaque fois.",
+   "texte": "C’est la preuve la plus simple, et celle qu’on jette toujours."
+  }
+ ],
+ "legende": "Forfait post-stationnement : vous avez 1 mois pour le contester, d’abord auprès du service indiqué sur l’avis. Sans réponse après 1 mois, vous pouvez saisir gratuitement en ligne le Tribunal du stationnement payant.\n\nLe recours ne suspend pas le délai de paiement de 3 mois. Ensuite, la majoration est de 20 %, avec un minimum de 50 €.\n\nEnregistrez-le, et photographiez vos tickets.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F34440 (29/10/2026).",
+ "hashtags": [
+  "#stationnement",
+  "#fps",
+  "#voiture",
+  "#amende",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur la contestation d’un forfait post-stationnement en deux étapes.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F34440 (29/10/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34440"
+  }
+ ]
+}

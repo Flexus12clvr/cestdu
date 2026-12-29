@@ -1,0 +1,76 @@
+{
+ "id": "R07",
+ "sujet": "Malade en congés : le réflexe",
+ "rubrique": "argent",
+ "objectif": "portée",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "scenes": [
+  {
+   "type": "couverture",
+   "titre": "Grippe pendant vos vacances ? Récupérez vos jours.",
+   "libelle": "POUR PRÉVENIR L’EMPLOYEUR",
+   "montant": "48 h",
+   "note": "avec un **arrêt de travail**",
+   "duree": 3.6
+  },
+  {
+   "type": "texte",
+   "titre": "Se soigner n’est pas se reposer.",
+   "texte": [
+    "La **Cour de cassation** l’a confirmé en septembre 2025 : ces congés se reprennent plus tard."
+   ],
+   "duree": 5
+  },
+  {
+   "type": "etapes",
+   "titre": "À faire",
+   "etapes": [
+    "Consulter et obtenir un arrêt.",
+    "L’envoyer sous 48 heures.",
+    "Demander le report par écrit."
+   ],
+   "duree": 5.6
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "**Pas d’arrêt de travail**, pas de report.",
+    "Agents publics : **d’autres règles**."
+   ],
+   "duree": 4.6
+  },
+  {
+   "type": "texte",
+   "titre": "Envoyez-le à un collègue qui part bientôt.",
+   "texte": [
+    "Le message à copier est dans le carrousel."
+   ],
+   "tampon": true,
+   "duree": 3.8,
+   "tampon_xy": [
+    760,
+    1420
+   ]
+  }
+ ],
+ "legende": "Tomber malade pendant ses vacances : les jours de congé couverts par un arrêt de travail peuvent être reportés, pour les salariés du privé.\n\nLa condition : prévenir l’employeur sous 48 heures. La Cour de cassation l’a confirmé le 10 septembre 2025.\n\nEnvoyez-le à un collègue qui part bientôt.\n\nInformation générale, vérifiée le 29/12/2026. Source : Service Public, fiche F2262 ; Entreprendre Service Public (16/09/2025).",
+ "hashtags": [
+  "#congespayes",
+  "#arretmaladie",
+  "#droitdutravail",
+  "#salarie",
+  "#cestdu"
+ ],
+ "alt": "Vidéo : comment récupérer ses jours de congé quand on tombe malade pendant ses vacances.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F2262",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2262"
+  },
+  {
+   "nom": "Entreprendre Service Public (16/09/2025)",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18456"
+  }
+ ]
+}

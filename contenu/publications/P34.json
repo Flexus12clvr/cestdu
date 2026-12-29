@@ -1,0 +1,90 @@
+{
+ "id": "P34",
+ "sujet": "Malade en vacances : jours rendus",
+ "rubrique": "argent",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Malade pendant vos vacances ? Vos congés vous sont rendus.",
+   "libelle": "PRÉVENEZ L’EMPLOYEUR SOUS",
+   "montant": "48 h",
+   "note": "avec un **arrêt de travail**"
+  },
+  {
+   "type": "texte",
+   "titre": "Se soigner n’est pas se reposer.",
+   "texte": [
+    "Le 10 septembre 2025, la **Cour de cassation** l’a confirmé : les jours de congé tombés pendant un arrêt maladie se **reprennent plus tard**.",
+    "La règle vient du droit européen."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Le jour où ça arrive",
+   "etapes": [
+    "Consultez : il faut un **arrêt de travail**, pas une simple ordonnance.",
+    "Envoyez-le à l’employeur **sous 48 heures**.",
+    "Demandez par écrit le **report** des jours concernés."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nJ’étais en congés du [date] au [date] et en arrêt maladie du [date] au [date], arrêt transmis le [date].\nMerci de reporter les [nombre] jours de congé concernés (Cour de cassation, 10 septembre 2025, n° 23-22.732).\n[Nom]"
+  },
+  {
+   "type": "bareme",
+   "titre": "Et l’arrêt maladie donne des congés",
+   "lignes": [
+    [
+     "Par mois d’arrêt",
+     "2 jours"
+    ],
+    [
+     "Maximum par an",
+     "24 jours"
+    ],
+    [
+     "Pour les reprendre au retour",
+     "15 mois"
+    ]
+   ],
+   "note": "Maladie non professionnelle, jours ouvrables. Les 15 mois partent de l’information donnée par l’employeur."
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Vous n’avez **pas d’arrêt de travail**, ou l’employeur n’a pas été prévenu.",
+    "Vous êtes **agent public** : les règles ne sont pas les mêmes.",
+    "Vous n’êtes pas malade, mais vous n’avez **pas posé** vos congés : sans accord, ils sont en général perdus."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Envoyez-le à un collègue qui part bientôt.",
+   "texte": "Regardez votre fiche de paie au retour : les jours doivent y revenir."
+  }
+ ],
+ "legende": "Tomber malade pendant ses congés : les jours concernés peuvent être reportés. La Cour de cassation l’a confirmé le 10 septembre 2025 pour les salariés du privé.\n\nLa condition : un arrêt de travail, transmis à l’employeur sous 48 heures.\n\nEt depuis avril 2024, un arrêt maladie fait aussi gagner des congés : 2 jours ouvrables par mois.\n\nEnvoyez-le à un collègue qui part bientôt.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiches F2262 et F37482 ; Entreprendre Service Public (16/09/2025).",
+ "hashtags": [
+  "#congespayes",
+  "#arretmaladie",
+  "#droitdutravail",
+  "#salarie",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur le report des congés payés en cas de maladie pendant les vacances.",
+ "sources": [
+  {
+   "nom": "Service Public, fiches F2262 et F37482",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2262"
+  },
+  {
+   "nom": "Entreprendre Service Public (16/09/2025)",
+   "url": "https://entreprendre.service-public.gouv.fr/actualites/A18456"
+  }
+ ]
+}
