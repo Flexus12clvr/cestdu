@@ -2,6 +2,9 @@ name: Publier
 on:
   schedule:
     - cron: "17,32,47 10-20 * * *"   # heure UTC ; robot.py compare avec l'heure de Paris
+  push:   # tout changement du robot lance une vérification, jamais une publication
+    branches: [main]
+    paths: ["moteur/**", ".github/workflows/publier.yml"]
   workflow_dispatch:
     inputs:
       verifier:
@@ -23,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install --quiet pillow tzdata
-      - run: python moteur/robot.py ${{ inputs.verifier && '--verifier' || '' }}
+      - run: python moteur/robot.py ${{ (inputs.verifier || github.event_name == 'push') && '--verifier' || '' }}
       - name: Noter le résultat dans le planning
         if: always()
         run: |
