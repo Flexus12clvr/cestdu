@@ -19,7 +19,8 @@ def verifier():
     if len(j.split()) > 1 or not j.isascii(): raise SystemExit("Le secret contient autre chose que le jeton (espace, retour à la ligne ou accent)")
     ig = publier.compte()["id"]
     publier.appel(f"{ig}/content_publishing_limit", "GET"); publier.appel(f"{ig}/media", "GET", fields="caption,permalink", limit=1)
-    bilan = f"compte {publier.COMPTE} relié, publication autorisée"
+    prochain = next((f'{l["id"]} le {l["date"]} à {l["heure"]}' for l in csv.DictReader(open(publier.PLAN, encoding="utf8")) if l["statut"] == "pret"), "aucun")
+    bilan = f"robot {'ACTIF' if os.environ.get('CESTDU_ACTIF') == 'oui' else 'EN PAUSE'}, prochain : {prochain}, compte {publier.COMPTE} relié, publication autorisée"
     try:
         d = publier.appel("debug_token", "GET", input_token=j)["data"]
         if "instagram_content_publish" not in d.get("scopes", ["instagram_content_publish"]): raise SystemExit("Il manque l'autorisation instagram_content_publish")
