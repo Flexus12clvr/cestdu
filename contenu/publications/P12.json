@@ -1,0 +1,74 @@
+{
+ "id": "P12",
+ "sujet": "Prime d’activité non demandée",
+ "rubrique": "argent",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-04-01",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Vous travaillez ? La moitié des foyers concernés ratent ceci.",
+   "libelle": "FOYERS QUI N’EN PROFITENT PAS",
+   "montant": "1 sur 2",
+   "note": "parmi ceux qui ont droit à la **prime d’activité**, fin 2021"
+  },
+  {
+   "type": "texte",
+   "titre": "Personne ne vous préviendra.",
+   "texte": [
+    "La prime d’activité complète les revenus modestes de ceux qui travaillent, **salariés comme indépendants**.",
+    "Elle n’est pas automatique : il faut **la demander**."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Savoir si vous y avez droit",
+   "etapes": [
+    "Prenez vos **revenus des 3 derniers mois**.",
+    "Faites la **simulation gratuite** sur caf.fr, ou msa.fr pour le régime agricole.",
+    "Le résultat est positif ? Déposez la **demande en ligne** aussitôt."
+   ]
+  },
+  {
+   "type": "texte",
+   "titre": "Chaque mois d’attente est perdu.",
+   "texte": [
+    "Le droit s’ouvre à partir du **mois de la demande**. En principe, pas de rattrapage pour les mois d’avant.",
+    "Ensuite, vos ressources sont à déclarer **tous les 3 mois**."
+   ]
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Les revenus de **tout le foyer** dépassent le plafond. Il dépend de votre situation.",
+    "Vous êtes **étudiant ou apprenti** avec un salaire trop faible : un minimum est exigé.",
+    "Vous ne travaillez **pas du tout** : d’autres aides existent."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Envoyez-le à quelqu’un qui dit « moi, je n’ai droit à rien ».",
+   "texte": "Vérifier est gratuit. N’utilisez que les sites officiels."
+  }
+ ],
+ "legende": "Un foyer éligible sur deux ne touche pas la prime d’activité. C’est le constat de la DREES, le service statistique des ministères sociaux, sur la situation fin 2021.\n\nBeaucoup pensent que c’est « pour les autres ». La simulation est gratuite et sans engagement sur caf.fr.\n\nLe piège : le droit commence au mois de la demande. Attendre, c’est perdre.\n\nEnvoyez-le à une personne qui travaille et qui compte.\n\nInformation générale, vérifiée le 29/12/2026. Sources : DREES, Études et Résultats n° 1379 (07/2026) ; Service Public, prime d’activité, fiche F2882.",
+ "hashtags": [
+  "#primedactivite",
+  "#caf",
+  "#pouvoirdachat",
+  "#aides",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur la prime d’activité, que la moitié des foyers éligibles ne perçoivent pas.",
+ "sources": [
+  {
+   "nom": "DREES, Études et Résultats n° 1379 (07/2026)",
+   "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ER1379_Non-recours_PA.pdf"
+  },
+  {
+   "nom": "Service Public, prime d’activité, fiche F2882",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2882"
+  }
+ ]
+}

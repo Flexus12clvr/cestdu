@@ -1,0 +1,90 @@
+{
+ "id": "P18",
+ "sujet": "Révision de loyer oubliée",
+ "rubrique": "logement",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-04-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Votre propriétaire a oublié d’augmenter le loyer ? Tant pis pour lui.",
+   "libelle": "PASSÉ CE DÉLAI, C’EST PERDU",
+   "montant": "1 an",
+   "note": "après la **date de révision** du bail"
+  },
+  {
+   "type": "texte",
+   "titre": "Pas de rattrapage surprise.",
+   "texte": [
+    "Il se réveille en retard ? La hausse compte **à partir de sa demande**, jamais avant.",
+    "Il ne peut pas vous réclamer les mois écoulés."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Avant d’accepter une hausse",
+   "lignes": [
+    [
+     "Le bail contient une **clause de révision**",
+     "Vérifiez"
+    ],
+    [
+     "La hausse suit l’indice **IRL**",
+     "Calculez"
+    ],
+    [
+     "Le logement est classé **F ou G**",
+     "Refusez"
+    ]
+   ],
+   "note": "F ou G : hausse interdite en métropole si le bail a été signé, renouvelé ou reconduit depuis le 24 août 2022."
+  },
+  {
+   "type": "texte",
+   "titre": "Le calcul, à refaire chez vous.",
+   "texte": [
+    "Loyer hors charges **×** nouvel IRL **÷** IRL du même trimestre un an plus tôt.",
+    "L’indice est publié par l’**Insee**, chaque trimestre."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nVous me demandez une révision de loyer pour la période du [date] au [date].\nLa révision ne s’applique pas rétroactivement, et elle est perdue passé un an (article 17-1 de la loi du 6 juillet 1989).\nMerci de rectifier votre demande et de m’indiquer les indices utilisés.\n[Nom]"
+  },
+  {
+   "type": "pasdu",
+   "titre": "La hausse est possible si…",
+   "cas": [
+    "Le bail la prévoit et le propriétaire la demande **dans l’année**.",
+    "Vous **renouvelez** le bail et le loyer était nettement sous-évalué : une autre procédure existe.",
+    "La demande porte sur les **charges** : ce sont d’autres règles."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Sortez votre bail et cherchez la date de révision.",
+   "texte": "Vous avez payé un rattrapage non dû ? Demandez le remboursement par écrit."
+  }
+ ],
+ "legende": "Révision du loyer oubliée : si le propriétaire ne la demande pas dans l’année, elle est perdue. Et s’il la demande en retard, elle ne vaut que pour l’avenir.\n\nAutre point à vérifier : pour un logement classé F ou G, la hausse est interdite en métropole dès lors que le bail a été signé, renouvelé ou reconduit depuis le 24 août 2022.\n\nEnvoyez-le à un locataire qui vient de recevoir un courrier.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F36511 (08/08/2025) ; Service Public, fiche F1311.",
+ "hashtags": [
+  "#loyer",
+  "#locataire",
+  "#irl",
+  "#droitslocataires",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur la révision du loyer oubliée par le propriétaire, perdue après un an et jamais rétroactive.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F36511 (08/08/2025)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36511/0_0"
+  },
+  {
+   "nom": "Service Public, fiche F1311",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1311"
+  }
+ ]
+}

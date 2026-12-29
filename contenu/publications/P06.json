@@ -1,0 +1,91 @@
+{
+ "id": "P06",
+ "sujet": "Train en retard",
+ "rubrique": "transports",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-06-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Votre train a 30 minutes de retard. Regardez l’heure.",
+   "libelle": "COMPENSATION TGV INOUI",
+   "montant": "75 %",
+   "note": "du billet **au-delà de 3 h de retard**"
+  },
+  {
+   "type": "bareme",
+   "titre": "TGV INOUI et Intercités, en France",
+   "lignes": [
+    [
+     "De 30 min à 2 h",
+     "25 %"
+    ],
+    [
+     "De 2 h à 3 h",
+     "50 %"
+    ],
+    [
+     "Plus de 3 h",
+     "75 %"
+    ]
+   ],
+   "note": "Quel que soit le motif du retard. Pour les TGV INOUI internationaux, le plafond est de 50 %."
+  },
+  {
+   "type": "bareme",
+   "titre": "Et avec OUIGO",
+   "lignes": [
+    [
+     "Moins d’1 h",
+     "Rien"
+    ],
+    [
+     "De 1 h à 2 h",
+     "25 %"
+    ],
+    [
+     "Plus de 2 h",
+     "50 %"
+    ]
+   ],
+   "note": "Automatique : vous n’avez aucune demande à faire."
+  },
+  {
+   "type": "texte",
+   "titre": "Bon d’achat ou argent ?",
+   "texte": [
+    "TGV INOUI et Intercités, **entre 30 min et 1 h** : un bon d’achat.",
+    "**Au-delà d’1 h** : vous pouvez demander de l’argent. Ne cochez pas « bon » par réflexe."
+   ]
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Le retard est de **moins de 30 minutes** à l’arrivée finale.",
+    "Vous étiez en **OUIGO** avec moins d’une heure de retard.",
+    "C’est un **TER** ou un train de banlieue : les règles dépendent de la région."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "À garder dans le téléphone, voiture 12.",
+   "texte": "La demande se fait en ligne sur SNCF Connect. Faites-la dès l’arrivée, billet en main."
+  }
+ ],
+ "legende": "30 minutes de retard à l’arrivée suffisent pour TGV INOUI et Intercités. Et le motif ne compte pas.\n\nLe piège : le bon d’achat proposé par défaut. Au-delà d’une heure de retard, vous pouvez demander un versement en argent.\n\nEnvoyez-le à la personne que vous attendez sur le quai.\n\nInformation générale, vérifiée le 29/12/2026. Sources : SNCF Connect, retard de votre train.",
+ "hashtags": [
+  "#sncf",
+  "#tgv",
+  "#trainenretard",
+  "#voyage",
+  "#cestdu"
+ ],
+ "alt": "Carrousel avec le barème de compensation des trains en retard TGV INOUI, Intercités et OUIGO.",
+ "sources": [
+  {
+   "nom": "SNCF Connect, retard de votre train",
+   "url": "https://www.sncf-connect.com/aide/retard-de-votre-train-et-remboursement"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+name: Publier
+on:
+  schedule:
+    - cron: "17,32,47 10-20 * * *"   # heure UTC ; robot.py compare avec l'heure de Paris
+  workflow_dispatch:
+    inputs:
+      verifier:
+        description: "Vérifier la connexion sans rien publier"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency: publier
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CESTDU_IG_JETON: ${{ secrets.CESTDU_IG_JETON }}
+      CESTDU_ACTIF: ${{ vars.CESTDU_ACTIF }}
+      CESTDU_URL_MEDIAS: https://raw.githubusercontent.com/${{ github.repository }}/main/sorties
+      CESTDU_URL_VIDEOS: https://cdn.jsdelivr.net/gh/${{ github.repository }}@main/sorties
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pillow tzdata
+      - run: python moteur/robot.py ${{ inputs.verifier && '--verifier' || '' }}
+      - name: Noter le résultat dans le planning
+        if: always()
+        run: |
+          git config user.name "robot"
+          git config user.email "robot@cestdu.invalid"
+          git add data/planning.csv
+          git diff --cached --quiet || { git commit -m "Planning mis à jour"; git push; }

@@ -1,0 +1,20 @@
+{
+ "id": "R04",
+ "sujet": "Démarchage : la phrase à dire",
+ "rubrique": "contrats",
+ "objectif": "portée",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-08-31",
+ "scenes": [
+  {"type": "couverture", "titre": "On vous appelle pour vous vendre un truc ?", "libelle": "DEPUIS LE 11 AOÛT 2026", "montant": "Interdit", "note": "**sans votre accord préalable**", "duree": 3.6},
+  {"type": "texte", "titre": "La phrase à dire :", "texte": ["**« Quand et comment ai-je donné mon consentement ? »**", "Puis raccrochez."], "duree": 5},
+  {"type": "bareme", "titre": "Ce que risque l’appelant", "lignes": [["Une personne", "75 000 €"], ["Une entreprise", "375 000 €"]], "note": "Amende maximale, par appel.", "duree": 4.6},
+  {"type": "texte", "titre": "Vous avez déjà dit oui ?", "texte": ["Le contrat conclu après un appel illégal est **nul**. Réclamez ce que vous avez payé."], "duree": 4.8},
+  {"type": "pasdu", "titre": "L’appel reste permis si…", "cas": ["Il porte sur votre **contrat en cours**.", "Vous aviez **donné votre accord**, par exemple en cochant une case."], "duree": 5.4},
+  {"type": "texte", "titre": "Envoyez-le à celui ou celle qui décroche toujours.", "texte": ["Numéro à signaler au 33700."], "tampon": true, "duree": 3.8, "tampon_xy": [760, 1420]}
+ ],
+ "legende": "Depuis le 11 août 2026, un professionnel ne peut plus vous démarcher par téléphone sans votre accord préalable.\n\nLa phrase à dire : « Quand et comment ai-je donné mon consentement ? »\n\nL’appel reste permis s’il porte sur un contrat en cours. Et un contrat conclu après un appel illégal est nul.\n\nEnvoyez-le à vos parents et grands-parents.\n\nInformation générale, vérifiée le 29/12/2026. Source : Service Public, fiche F33267.",
+ "hashtags": ["#demarchage", "#arnaque", "#droitsconso", "#bloctel", "#cestdu"],
+ "alt": "Vidéo : le démarchage téléphonique sans accord préalable est interdit, la phrase à dire et les amendes prévues.",
+ "sources": [{"nom": "Service Public, fiche F33267 (12/08/2026)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33267"}]
+}

@@ -1,0 +1,78 @@
+{
+ "id": "P13",
+ "sujet": "Préavis réduit à 1 mois",
+ "rubrique": "logement",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-07-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Trois mois de préavis ? Peut‑être un seul.",
+   "libelle": "PRÉAVIS RÉDUIT, LOGEMENT VIDE",
+   "montant": "1 mois",
+   "note": "si vous écrivez **le bon motif** dans la lettre"
+  },
+  {
+   "type": "bareme",
+   "titre": "Les règles de départ",
+   "lignes": [
+    [
+     "Logement **meublé**",
+     "1 mois"
+    ],
+    [
+     "Logement vide en **zone tendue**",
+     "1 mois"
+    ],
+    [
+     "Logement vide, ailleurs",
+     "3 mois"
+    ]
+   ],
+   "note": "Zone tendue : la liste des communes est fixée par décret. Un simulateur existe sur service-public.gouv.fr."
+  },
+  {
+   "type": "texte",
+   "titre": "Hors zone tendue, ces situations comptent aussi.",
+   "texte": [
+    "**Travail** : premier emploi, mutation, perte d’emploi, nouvel emploi après une perte.",
+    "**Vie** : état de santé incompatible avec le logement, violences dans le couple, RSA ou AAH, logement social obtenu."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "La lettre à copier",
+   "texte": "Bonjour,\nJe vous donne congé du logement situé [adresse].\nMon préavis est réduit à 1 mois pour le motif suivant : [motif], justificatif joint (article 15 de la loi du 6 juillet 1989).\nJe propose un état des lieux le [date].\n[Nom, nouvelle adresse]"
+  },
+  {
+   "type": "pasdu",
+   "titre": "Vous restez à 3 mois si…",
+   "cas": [
+    "Vous **oubliez le motif** dans la lettre de congé.",
+    "Vous ne joignez **pas le justificatif** demandé.",
+    "Votre CDD devient un CDI : ce n’est **pas un premier emploi**, en principe."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "À relire avant d’envoyer votre congé.",
+   "texte": "Le délai part du jour où le propriétaire reçoit la lettre, pas du jour où vous l’envoyez."
+  }
+ ],
+ "legende": "Préavis réduit à 1 mois : le droit existe, mais il se perd avec un simple oubli. Si le motif n’est pas écrit dans la lettre de congé, le préavis repasse à 3 mois.\n\nEn meublé, c’est toujours 1 mois. En location vide, cela dépend de la commune ou de votre situation : mutation, perte d’emploi, santé, RSA…\n\nEnvoyez-le à quelqu’un qui cherche un nouvel appartement.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F1168 (16/04/2026).",
+ "hashtags": [
+  "#preavis",
+  "#locataire",
+  "#location",
+  "#demenagement",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur les cas de préavis réduit à un mois pour un locataire et la lettre à envoyer.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F1168 (16/04/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1168"
+  }
+ ]
+}

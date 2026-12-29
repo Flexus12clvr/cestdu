@@ -1,0 +1,95 @@
+{
+ "id": "P19",
+ "sujet": "Bagage perdu, retardé ou abîmé",
+ "rubrique": "transports",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-08-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Bagage abîmé ? Le compte à rebours a commencé.",
+   "libelle": "POUR RÉCLAMER PAR ÉCRIT",
+   "montant": "7 jours",
+   "note": "après avoir **récupéré la valise abîmée**"
+  },
+  {
+   "type": "bareme",
+   "titre": "Les délais à connaître",
+   "lignes": [
+    [
+     "Valise **abîmée**",
+     "7 jours"
+    ],
+    [
+     "Valise **rendue en retard**",
+     "21 jours"
+    ],
+    [
+     "Valise considérée **perdue** après",
+     "21 jours"
+    ],
+    [
+     "Pour saisir le **tribunal**",
+     "2 ans"
+    ]
+   ],
+   "note": "Convention de Montréal, la plus courante. D’autres délais, plus courts, s’appliquent à certains pays."
+  },
+  {
+   "type": "etapes",
+   "titre": "Avant même de quitter l’aéroport",
+   "etapes": [
+    "Allez au **comptoir bagages** et faites constater le problème.",
+    "Gardez l’**étiquette** et la carte d’embarquement.",
+    "**Photographiez** la valise et son contenu.",
+    "Écrivez ensuite à la **compagnie** : le constat seul ne suffit pas."
+   ]
+  },
+  {
+   "type": "texte",
+   "titre": "Valise en retard ? Achetez l’essentiel.",
+   "texte": [
+    "Brosse à dents, sous-vêtements, chargeur : gardez **chaque ticket** et joignez-les à la réclamation.",
+    "L’indemnisation est **plafonnée**. Vérifiez aussi l’assurance de votre carte bancaire."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nMa valise, étiquette n° [numéro], vol [numéro] du [date], a été [abîmée / rendue le (date) / jamais livrée].\nJe vous demande de m’indemniser de [montant] €, justificatifs joints, en application de la convention de Montréal.\n[Nom, réservation]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "C’était un **bagage cabine** resté avec vous.",
+    "Vous avez laissé passer le **délai de réclamation**.",
+    "Le dommage vient d’un **défaut de la valise** ou d’un objet fragile mal emballé."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "À enregistrer avant de boucler la valise.",
+   "texte": "Une photo du contenu avant le départ : dix secondes, et la meilleure preuve."
+  }
+ ],
+ "legende": "Bagage abîmé en avion : vous avez 7 jours pour réclamer par écrit à la compagnie. Pour une valise rendue en retard, 21 jours. Après 21 jours sans nouvelles, elle est considérée comme perdue.\n\nLe piège : croire que le constat fait au comptoir de l’aéroport suffit. Il faut aussi écrire à la compagnie.\n\nLe montant maximal dépend d’une unité internationale qui varie. Demandez-le à la compagnie le jour de votre réclamation.\n\nEnregistrez-le avant de partir.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F11370 ; Service Public, actualité A16687.",
+ "hashtags": [
+  "#bagageperdu",
+  "#avion",
+  "#voyage",
+  "#vacances",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur les délais pour réclamer en cas de bagage perdu, retardé ou abîmé en avion.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F11370",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11370"
+  },
+  {
+   "nom": "Service Public, actualité A16687",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16687"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "id": "P11",
+ "sujet": "Colis jamais arrivé",
+ "rubrique": "achats",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-06-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Colis jamais reçu ? Ce n’est pas à vous de le chercher.",
+   "libelle": "À REMBOURSER PAR LE VENDEUR",
+   "montant": "100 %",
+   "note": "sous **14 jours** après l’annulation"
+  },
+  {
+   "type": "texte",
+   "titre": "« Voyez avec le transporteur. » Non.",
+   "texte": [
+    "Votre contrat est avec **le vendeur**. C’est à lui de livrer, donc à lui de régler le problème.",
+    "Aucune date annoncée ? Il a **30 jours** maximum après la commande."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Comment récupérer votre argent",
+   "etapes": [
+    "Demandez par écrit la livraison dans un **nouveau délai raisonnable**.",
+    "Toujours rien ? **Annulez** la commande par écrit. Un mail suffit.",
+    "Le vendeur a **14 jours** pour tout rembourser."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Il tarde encore ? Ça s’ajoute.",
+   "lignes": [
+    [
+     "Jusqu’à 30 jours",
+     "+10 %"
+    ],
+    [
+     "De 31 à 60 jours",
+     "+20 %"
+    ],
+    [
+     "Au-delà",
+     "+50 %"
+    ]
+   ],
+   "note": "Jours comptés après l’annulation du contrat."
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nMa commande n° [numéro] du [date] n’a pas été livrée. Je vous demande de la livrer avant le [date].\nÀ défaut, je considérerai le contrat comme résolu et vous demanderai le remboursement intégral (articles L216-6 et L216-7 du Code de la consommation).\n[Nom]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Vous avez choisi **votre propre transporteur**, hors de ceux proposés.",
+    "Vous avez acheté à un **particulier** : les règles du site s’appliquent.",
+    "Le colis est « livré » mais absent : exigez d’abord un **nouvel envoi**, en recommandé."
+   ],
+   "titre": "C’est différent si…"
+  },
+  {
+   "type": "fin",
+   "titre": "À garder jusqu’au prochain « votre colis arrive ».",
+   "texte": "Vous pouvez annuler tout de suite si la date était essentielle, comme pour un mariage."
+  }
+ ],
+ "legende": "Le vendeur vous renvoie vers le transporteur ? Votre contrat est avec le vendeur, c’est lui qui doit livrer.\n\nLa marche à suivre : un délai supplémentaire par écrit, puis l’annulation, puis un remboursement complet sous 14 jours. Un mail suffit.\n\nEnregistrez le message type, il sert plus souvent qu’on ne le croit.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public / justice.fr, livraison.",
+ "hashtags": [
+  "#colis",
+  "#livraison",
+  "#remboursement",
+  "#droitsconso",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur les droits en cas de colis non livré : délai, annulation, remboursement et majorations.",
+ "sources": [
+  {
+   "nom": "Service Public / justice.fr, livraison",
+   "url": "https://www.justice.fr/fiche/achat-distance-livraison-bien-execution-prestation"
+  }
+ ]
+}

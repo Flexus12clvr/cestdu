@@ -1,0 +1,68 @@
+{
+ "id": "P04",
+ "sujet": "Garantie légale 2 ans",
+ "rubrique": "achats",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-08-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "En panne après un an ? C’est encore au vendeur.",
+   "libelle": "GARANTIE LÉGALE, GRATUITE",
+   "montant": "2 ans",
+   "note": "sur le neuf **et l’occasion achetée à un pro**"
+  },
+  {
+   "type": "texte",
+   "titre": "« Voyez avec la marque. » Non.",
+   "texte": [
+    "C’est **le vendeur** qui répond de la garantie légale. Pas la marque, pas vous.",
+    "Sur un produit neuf, le défaut est **présumé d’origine** pendant 2 ans. S’il conteste, c’est à lui de le prouver."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Ce que vous pouvez exiger",
+   "etapes": [
+    "Réparation **ou** remplacement, sans aucun frais.",
+    "Une solution **sous 30 jours**.",
+    "Sinon : garder l’objet et payer moins, ou le rendre et être **remboursé**.",
+    "Réparé ? La garantie gagne **12 mois**."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nMon [produit], acheté chez vous le [date], présente ce défaut : [défaut].\nEn application de la garantie légale de conformité (articles L217-3 et suivants du Code de la consommation), je demande [sa réparation / son remplacement] sans frais, sous 30 jours.\n[Nom, n° de facture]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Vous l’avez acheté à un **particulier**.",
+    "La panne vient d’une **mauvaise utilisation** ou d’un choc.",
+    "D’occasion : après 1 an, c’est à **vous de prouver** que le défaut existait."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Avant de racheter, relisez ce feuillet.",
+   "texte": "Et avant de payer une extension de garantie, comptez ce que la loi vous donne déjà."
+  }
+ ],
+ "legende": "« Votre produit n’est plus sous garantie, voyez avec la marque. » C’est faux pendant 2 ans, si vous avez acheté à un professionnel.\n\nLa garantie légale de conformité est gratuite, elle vise le vendeur, et sur du neuf vous n’avez pas à prouver l’origine du défaut.\n\nBonus peu connu : choisissez la réparation et vous gagnez 12 mois de garantie.\n\nEnregistrez, puis cherchez la facture de l’appareil qui dort dans votre placard.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F11094 (17/08/2026).",
+ "hashtags": [
+  "#garantielegale",
+  "#electromenager",
+  "#droitsconso",
+  "#panne",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur la garantie légale de conformité de deux ans et ce que l’on peut exiger du vendeur.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F11094 (17/08/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094"
+  }
+ ]
+}

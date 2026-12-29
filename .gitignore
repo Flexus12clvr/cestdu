@@ -1,0 +1,19 @@
+# Dépôt PUBLIC : seul ce qui sert à publier y entre. Le Carnet payant et les documents internes restent ici.
+/*
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/moteur/
+/moteur/*
+!/moteur/commun.py
+!/moteur/controle.py
+!/moteur/publier.py
+!/moteur/robot.py
+!/contenu/
+!/data/
+/data/*
+!/data/planning.csv
+!/sorties/
+/sorties/*
+!/sorties/carrousels/
+!/sorties/reels/

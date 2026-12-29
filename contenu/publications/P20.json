@@ -1,0 +1,86 @@
+{
+ "id": "P20",
+ "sujet": "Vice caché entre particuliers",
+ "rubrique": "achats",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-10-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Acheté à un particulier, en panne aussitôt ? Pas forcément perdu.",
+   "libelle": "POUR AGIR",
+   "montant": "2 ans",
+   "note": "après la **découverte du défaut**"
+  },
+  {
+   "type": "texte",
+   "titre": "Pas de garantie magasin. Mais une garantie.",
+   "texte": [
+    "Un particulier n’offre pas la garantie légale de 2 ans des magasins.",
+    "Mais il répond des **vices cachés** : un défaut grave, présent avant la vente et que vous ne pouviez pas voir."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Les trois conditions",
+   "etapes": [
+    "Le défaut était **caché** au moment de l’achat.",
+    "Il **existait déjà** avant la vente.",
+    "Il rend l’objet **inutilisable**, ou vous l’auriez payé moins cher."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Ce que vous pouvez demander",
+   "lignes": [
+    [
+     "Vous **rendez** l’objet",
+     "Tout le prix"
+    ],
+    [
+     "Vous le **gardez**",
+     "Une partie"
+    ]
+   ],
+   "note": "C’est à vous de prouver le défaut : devis, attestation d’un réparateur, expertise."
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nJe vous ai acheté [objet] le [date] pour [montant] €. J’ai découvert le [date] le défaut suivant : [défaut]. Un professionnel confirme qu’il existait avant la vente (document joint).\nAu titre des vices cachés (articles 1641 et suivants du Code civil), je vous demande [le remboursement contre restitution / une réduction du prix].\n[Nom]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Le défaut était **visible**, écrit dans l’annonce, ou dû à l’**usure normale**.",
+    "Un écrit **exclut la garantie** et le vendeur ignorait le défaut. S’il le connaissait, l’exclusion ne vaut rien.",
+    "Vous n’avez **aucune preuve** que le défaut datait d’avant la vente."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Gardez l’annonce. Faites une capture avant d’acheter.",
+   "texte": "Un conciliateur de justice peut vous aider à trouver un accord, gratuitement."
+  }
+ ],
+ "legende": "Vice caché entre particuliers : une voiture, un canapé ou un lave-linge d’occasion peut être remboursé si le défaut était caché, grave et déjà présent avant la vente.\n\nVous avez 2 ans après la découverte du défaut, dans la limite de 20 ans après l’achat. Mais c’est à vous de prouver. Un avis écrit de réparateur est souvent le point de départ.\n\nAttention aux mentions comme « vendu sans garantie des vices cachés » : elles comptent, sauf si le vendeur connaissait le défaut.\n\nLe bon réflexe : faire une capture de l’annonce avant de payer. Elle disparaît souvent ensuite.\n\nEnvoyez-le à celui ou celle qui achète tout d’occasion.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F11007 (25/11/2025), Notaires de Paris, article 1643 du Code civil.",
+ "hashtags": [
+  "#vicecache",
+  "#occasion",
+  "#secondemain",
+  "#voitureoccasion",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur la garantie des vices cachés pour un achat entre particuliers.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F11007 (25/11/2025)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11007"
+  },
+  {
+   "nom": "Notaires de Paris, article 1643 du Code civil",
+   "url": "https://paris.notaires.fr/fr/actualites/vente-immobiliere-le-vendeur-est-il-garant-des-vices-caches"
+  }
+ ]
+}

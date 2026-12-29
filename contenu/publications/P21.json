@@ -1,0 +1,82 @@
+{
+ "id": "P21",
+ "sujet": "Charges locatives : les justificatifs",
+ "rubrique": "logement",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-04-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "200 € de charges à rattraper ? Demandez les factures.",
+   "libelle": "POUR VOIR LES JUSTIFICATIFS",
+   "montant": "6 mois",
+   "note": "après l’envoi du **décompte annuel**"
+  },
+  {
+   "type": "texte",
+   "titre": "Une régularisation, ça se prouve.",
+   "texte": [
+    "Le propriétaire compare ce que vous avez **versé** à ce qui a été **dépensé**, au moins une fois par an.",
+    "Il doit vous envoyer le **détail par type de charge**, un mois avant."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Et ça marche dans les deux sens",
+   "lignes": [
+    [
+     "Il peut vous réclamer un impayé pendant",
+     "3 ans"
+    ],
+    [
+     "Vous pouvez réclamer un trop-versé pendant",
+     "3 ans"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "type": "texte",
+   "titre": "Le rappel arrive très en retard ?",
+   "texte": [
+    "Il n’a pas été fait avant la fin de l’année suivante : vous pouvez exiger de payer **en 12 fois**.",
+    "Un juge peut même refuser un rappel jugé **déloyal et brutal**."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nJ’ai reçu une régularisation de charges de [montant] € pour l’année [année].\nMerci de m’adresser le décompte par nature de charges, le mode de répartition, et de m’indiquer quand consulter les factures (article 23 de la loi du 6 juillet 1989).\n[Nom, adresse]"
+  },
+  {
+   "type": "pasdu",
+   "titre": "C’est différent si…",
+   "cas": [
+    "Vous payez un **forfait de charges** en meublé : il n’y a ni rattrapage ni remboursement.",
+    "La dépense est **à la charge du propriétaire**, comme les gros travaux : elle ne doit pas figurer au décompte.",
+    "La régularisation est **justifiée** : elle reste due, même si elle tombe mal."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "À ressortir au prochain décompte.",
+   "texte": "Comparez avec l’année d’avant : une ligne qui double mérite une question."
+  }
+ ],
+ "legende": "Régularisation de charges locatives : avant de payer, demandez le détail. Le propriétaire doit tenir les justificatifs à votre disposition pendant 6 mois après l’envoi du décompte.\n\nVous avez trop versé ? Vous pouvez réclamer pendant 3 ans.\n\nLe rappel arrive avec plus d’un an de retard ? Vous pouvez demander à payer en 12 fois.\n\nEnregistrez-le pour le prochain courrier de l’agence.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F947 (15/04/2025).",
+ "hashtags": [
+  "#chargeslocatives",
+  "#locataire",
+  "#location",
+  "#droitslocataires",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur la régularisation des charges locatives et l’accès aux justificatifs.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F947 (15/04/2025)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F947"
+  }
+ ]
+}

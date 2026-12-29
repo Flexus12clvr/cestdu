@@ -1,0 +1,19 @@
+{
+ "id": "R05",
+ "sujet": "Achat en ligne : refuser l’avoir",
+ "rubrique": "achats",
+ "objectif": "portée",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-06-30",
+ "scenes": [
+  {"type": "couverture", "titre": "« On vous fait un avoir. » Non merci.", "libelle": "ACHAT EN LIGNE REGRETTÉ", "montant": "14 jours", "note": "pour changer d’avis, **sans donner de raison**", "duree": 3.6},
+  {"type": "texte", "titre": "On vous rend l’argent.", "texte": ["Le prix **et la livraison standard**, sur le même moyen de paiement.", "Le retour reste en général à vos frais."], "duree": 5.4},
+  {"type": "bareme", "titre": "Il tarde à rembourser ? Ça grimpe.", "lignes": [["10 à 20 jours de retard", "+5 %"], ["20 à 30 jours", "+10 %"], ["30 à 60 jours", "+20 %"], ["60 à 90 jours", "+50 %"]], "duree": 6.4},
+  {"type": "pasdu", "cas": ["Article **sur mesure** ou périssable.", "**Hôtel, transport ou spectacle** à date fixe."], "duree": 4.8},
+  {"type": "texte", "titre": "Le message à copier est dans le carrousel.", "texte": ["Enregistrez pour votre prochain colis raté."], "tampon": true, "duree": 3.8, "tampon_xy": [760, 1420]}
+ ],
+ "legende": "Un achat en ligne regretté ? Vous avez 14 jours après la livraison pour changer d’avis, sans vous justifier.\n\nLe vendeur rembourse le prix et la livraison standard. Un avoir ne peut pas vous être imposé. Les frais de retour restent en général à votre charge.\n\nIl a 14 jours pour rembourser, mais peut attendre le colis ou sa preuve d’envoi. Au-delà, la somme est majorée selon le retard.\n\nEnregistrez-le pour votre prochain colis raté.\n\nInformation générale, vérifiée le 29/12/2026. Source : Service Public, fiche F10485.",
+ "hashtags": ["#retractation", "#achatenligne", "#remboursement", "#droitsconso", "#cestdu"],
+ "alt": "Vidéo : 14 jours pour rendre un achat en ligne, remboursement sans avoir imposé et majorations en cas de retard.",
+ "sources": [{"nom": "Service Public, fiche F10485", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485"}]
+}

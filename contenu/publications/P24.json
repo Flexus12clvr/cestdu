@@ -1,0 +1,86 @@
+{
+ "id": "P24",
+ "sujet": "Fuite d’eau et facture plafonnée",
+ "rubrique": "logement",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-10-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Fuite d’eau, facture énorme ? Elle a un plafond.",
+   "libelle": "CE QUE VOUS PAYEZ AU MAXIMUM",
+   "montant": "× 2",
+   "note": "votre **consommation habituelle**, pas plus"
+  },
+  {
+   "type": "texte",
+   "titre": "Le service de l’eau doit vous alerter.",
+   "texte": [
+    "Dès que votre consommation dépasse **le double** de la moyenne des 3 dernières années.",
+    "Il ne vous a **pas prévenu** ? Vous ne payez pas ce qui dépasse le double."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Vous avez 1 mois pour agir",
+   "etapes": [
+    "Faites **réparer** la fuite par un professionnel.",
+    "Demandez une **attestation** : date de réparation et emplacement de la fuite.",
+    "Envoyez-la en **recommandé** au service de l’eau, dans le mois qui suit l’alerte."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Exemple : 100 m³ par an d’habitude",
+   "lignes": [
+    [
+     "Relevé après la fuite",
+     "350 m³"
+    ],
+    [
+     "Volume facturé au maximum",
+     "200 m³"
+    ],
+    [
+     "Volume effacé",
+     "150 m³"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nVous m’avez signalé le [date] une consommation anormale. Une fuite a été réparée le [date], attestation jointe.\nJe demande le plafonnement de ma facture au double de ma consommation moyenne (article L2224-12-4 du Code général des collectivités territoriales).\n[Nom, n° d’abonné]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "La fuite vient d’un **appareil ménager, des sanitaires ou du chauffage** : chasse d’eau, lave-linge…",
+    "Vous avez laissé passer le **délai d’un mois**.",
+    "Il n’y a **pas de fuite** et le compteur fonctionne : la facture est due."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Relevez votre compteur ce soir. Puis demain matin.",
+   "texte": "S’il a tourné pendant la nuit sans robinet ouvert, cherchez la fuite."
+  }
+ ],
+ "legende": "Fuite d’eau après compteur : votre facture peut être plafonnée au double de votre consommation habituelle. Le reste est effacé.\n\nLa condition : faire réparer, puis envoyer l’attestation du professionnel dans le mois qui suit l’alerte du service de l’eau.\n\nAttention, une chasse d’eau ou un lave-linge qui fuit ne donne pas droit au plafonnement.\n\nEnregistrez-le, et relevez votre compteur ce soir.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F389 (09/10/2026).",
+ "hashtags": [
+  "#fuitedeau",
+  "#factureeau",
+  "#logement",
+  "#budget",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur le plafonnement de la facture d’eau en cas de fuite après compteur.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F389 (09/10/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F389"
+  }
+ ]
+}

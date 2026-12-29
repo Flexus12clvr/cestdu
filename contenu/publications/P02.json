@@ -1,0 +1,85 @@
+{
+ "id": "P02",
+ "sujet": "Soldes : ni repris ni échangé",
+ "rubrique": "achats",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-01-05",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "« Ni repris, ni échangé » ? Pas si c’est défectueux.",
+   "libelle": "GARANTIE SUR UN ARTICLE SOLDÉ",
+   "montant": "2 ans",
+   "note": "**exactement comme au prix fort**"
+  },
+  {
+   "type": "texte",
+   "titre": "Le panneau en caisse n’efface pas la loi.",
+   "texte": [
+    "Un défaut caché apparaît sur un article soldé ? Le vendeur doit le **réparer, le remplacer ou vous rembourser**.",
+    "La garantie légale de conformité s’applique, soldes ou pas."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Soldé, et pourtant…",
+   "lignes": [
+    [
+     "Défaut découvert après l’achat",
+     "Dû"
+    ],
+    [
+     "Acheté en ligne, vous changez d’avis",
+     "14 jours"
+    ],
+    [
+     "Mauvaise taille, en magasin",
+     "Au choix du vendeur"
+    ]
+   ],
+   "note": "Si l’enseigne affiche une politique d’échange, elle doit la respecter."
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nJ’ai acheté [article] le [date], en solde. Il présente le défaut suivant : [défaut].\nLa garantie légale de conformité s’applique aussi aux articles soldés (articles L217-3 et suivants du Code de la consommation).\nJe demande [sa réparation / son remplacement].\n[Nom, n° de ticket]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Le défaut était **visible ou signalé** au moment de l’achat.",
+    "Vous avez **changé d’avis** sur un achat en magasin.",
+    "Vous avez acheté à un **particulier**."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "À ressortir en caisse dès le 6 janvier.",
+   "texte": "Soldes d’hiver 2027 : du 6 janvier au 9 février dans la plupart des départements. Gardez vos tickets."
+  }
+ ],
+ "legende": "« Ni repris, ni échangé » : la phrase la plus mal comprise des soldes.\n\nElle vaut pour un simple changement d’avis en magasin. Elle ne vaut rien face à un défaut : un article soldé garde la garantie légale de 2 ans. Et en ligne, vous avez toujours 14 jours pour vous rétracter.\n\nSoldes d’hiver 2027 : du 6 janvier 8 h au 9 février dans la plupart des départements (dates différentes en Lorraine et outre-mer).\n\nEnvoyez-le à la personne qui prépare déjà son panier.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, dates des soldes 2027 ; Service Public, fiche F11094 (17/08/2026) ; Bercy, vos droits pendant les soldes.",
+ "hashtags": [
+  "#soldes",
+  "#soldeshiver",
+  "#droitsconso",
+  "#garantielegale",
+  "#cestdu"
+ ],
+ "alt": "Carrousel : la garantie légale de deux ans s’applique aux articles soldés.",
+ "sources": [
+  {
+   "nom": "Service Public, dates des soldes 2027",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15407"
+  },
+  {
+   "nom": "Service Public, fiche F11094 (17/08/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094"
+  },
+  {
+   "nom": "Bercy, vos droits pendant les soldes",
+   "url": "https://www.economie.gouv.fr/particuliers/soldes-consommateurs-droits"
+  }
+ ]
+}

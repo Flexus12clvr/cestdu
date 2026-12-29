@@ -1,0 +1,72 @@
+{
+ "id": "R03",
+ "sujet": "Ciclade : chercher son argent oublié",
+ "rubrique": "argent",
+ "objectif": "portée",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-04-15",
+ "scenes": [
+  {
+   "type": "couverture",
+   "titre": "Tapez votre nom sur ce site officiel.",
+   "libelle": "RENDU EN MOYENNE EN 2025",
+   "montant": "943 €",
+   "note": "par dossier. **Et c’est gratuit.**",
+   "duree": 3.6
+  },
+  {
+   "type": "texte",
+   "titre": "ciclade.fr",
+   "texte": [
+    "Vieux livret, ancienne banque, assurance vie d’un proche : l’argent oublié finit à la **Caisse des Dépôts**."
+   ],
+   "duree": 5
+  },
+  {
+   "type": "etapes",
+   "titre": "Trois recherches à faire",
+   "etapes": [
+    "Votre nom actuel.",
+    "Votre nom de naissance.",
+    "Un proche décédé dont vous héritez."
+   ],
+   "duree": 5.5
+  },
+  {
+   "type": "texte",
+   "titre": "Au bout de 30 ans, en général, l’État garde tout.",
+   "texte": [
+    "89 millions d’euros en 2025."
+   ],
+   "duree": 4.2
+  },
+  {
+   "type": "texte",
+   "titre": "Envoyez-le à vos parents.",
+   "texte": [
+    "On vous demande de payer ? C’est une arnaque."
+   ],
+   "tampon": true,
+   "duree": 3.8,
+   "tampon_xy": [
+    760,
+    1420
+   ]
+  }
+ ],
+ "legende": "943 € : c’est la somme moyenne rendue par dossier en 2025 grâce à Ciclade, le service gratuit de la Caisse des Dépôts.\n\nCherchez avec votre nom actuel, votre nom de naissance, puis celui d’un proche décédé dont vous héritez.\n\nPersonne ne doit vous demander de frais.\n\nEnvoyez-le à vos parents : ils ont eu plus de livrets que vous.\n\nInformation générale, vérifiée le 29/12/2026. Source : Banque des Territoires, bilan Ciclade 2025.",
+ "hashtags": [
+  "#ciclade",
+  "#argentoublie",
+  "#epargne",
+  "#heritage",
+  "#cestdu"
+ ],
+ "alt": "Vidéo : comment chercher gratuitement un compte oublié sur ciclade.fr.",
+ "sources": [
+  {
+   "nom": "Banque des Territoires, bilan Ciclade 2025",
+   "url": "https://www.banquedesterritoires.fr/comptes-et-contrats-inactifs-ciclade-restitue-164-millions-deuros-aux-beneficiaires-en-2025"
+  }
+ ]
+}

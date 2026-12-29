@@ -1,0 +1,94 @@
+{
+ "id": "P15",
+ "sujet": "Vol annulé",
+ "rubrique": "transports",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Vol annulé : le remboursement ne suffit pas.",
+   "libelle": "INDEMNITÉ EN PLUS DU BILLET",
+   "montant": "600 €",
+   "note": "maximum par passager, **selon la distance**"
+  },
+  {
+   "type": "texte",
+   "titre": "Deux droits, pas un seul.",
+   "texte": [
+    "**Un** : votre billet remboursé, ou un autre vol. C’est vous qui choisissez.",
+    "**Deux** : une indemnité si l’on vous a prévenu tard. Elle s’ajoute au remboursement."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Le montant de l’indemnité",
+   "lignes": [
+    [
+     "1 500 km ou moins",
+     "250 €"
+    ],
+    [
+     "Trajet plus long dans l’UE",
+     "400 €"
+    ],
+    [
+     "1 500 à 3 500 km hors UE",
+     "400 €"
+    ],
+    [
+     "Plus de 3 500 km hors UE",
+     "600 €"
+    ]
+   ],
+   "note": "Elle peut être réduite de moitié si l’on vous propose un autre vol."
+  },
+  {
+   "type": "etapes",
+   "titre": "Pendant l’attente, on vous doit aussi",
+   "etapes": [
+    "Des **repas et boissons**.",
+    "L’**hôtel** et le trajet si le départ est reporté au lendemain.",
+    "Rien n’est proposé ? **Gardez vos tickets** et demandez le remboursement."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nLe vol [numéro] du [date] a été annulé. J’en ai été informé(e) le [date].\nJe demande [le remboursement du billet sous 7 jours] et l’indemnité de [montant] € par passager prévue à l’article 7 du règlement (CE) n° 261/2004.\nMerci d’un versement en argent, pas en bon.\n[Nom, réservation]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Vous avez été prévenu **au moins 2 semaines** avant.",
+    "On vous a proposé un vol de remplacement à des **horaires très proches**.",
+    "La cause est **extraordinaire** : tempête, grève des contrôleurs aériens…"
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "À envoyer au groupe des vacances.",
+   "texte": "L’indemnité tombe si la cause est extraordinaire. Le billet et la prise en charge, eux, restent dus."
+  }
+ ],
+ "legende": "Vol annulé : la compagnie propose souvent un remboursement et s’arrête là. Or, si elle vous a prévenu moins de 2 semaines avant, une indemnité de 250 à 600 € peut s’ajouter.\n\nElle n’est pas due en cas de circonstances extraordinaires. Mais même là, vous gardez le choix entre le remboursement et un autre vol, et la compagnie vous doit repas et hôtel pendant l’attente.\n\nEnvoyez-le au groupe des prochaines vacances.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public / justice.fr, vol annulé ; Règlement (CE) 261/2004.",
+ "hashtags": [
+  "#volannule",
+  "#vacances",
+  "#avion",
+  "#droitspassagers",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur les droits en cas de vol annulé : remboursement, indemnité de 250 à 600 euros et prise en charge.",
+ "sources": [
+  {
+   "nom": "Service Public / justice.fr, vol annulé",
+   "url": "https://www.justice.fr/fiche/voyage-avion-vol-annule"
+  },
+  {
+   "nom": "Règlement (CE) 261/2004",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32004R0261"
+  }
+ ]
+}

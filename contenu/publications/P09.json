@@ -1,0 +1,77 @@
+{
+ "id": "P09",
+ "sujet": "Démarchage téléphonique interdit",
+ "rubrique": "contrats",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-08-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Le démarchage par téléphone est interdit. Vraiment.",
+   "libelle": "DEPUIS LE 11 AOÛT 2026",
+   "montant": "0 appel",
+   "note": "**sans votre accord préalable**"
+  },
+  {
+   "type": "texte",
+   "titre": "Avant, il fallait dire non. Maintenant, il faut avoir dit oui.",
+   "texte": [
+    "Sans **consentement donné avant l’appel**, un professionnel ne peut plus vous démarcher.",
+    "Plus besoin de s’inscrire sur Bloctel : le service a fermé."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Ce qu’il risque, par appel",
+   "lignes": [
+    [
+     "Une personne",
+     "75 000 €"
+    ],
+    [
+     "Une entreprise",
+     "375 000 €"
+    ]
+   ],
+   "note": "Montants maximaux de l’amende administrative."
+  },
+  {
+   "type": "texte",
+   "titre": "Vous avez dit oui au téléphone ?",
+   "texte": [
+    "Le contrat signé à la suite d’un démarchage illégal est **nul**.",
+    "Pas « résiliable » : nul. Vous pouvez réclamer **ce que vous avez payé**."
+   ]
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Vous avez un **contrat en cours** et l’appel porte dessus.",
+    "Vous aviez **donné votre accord**, par exemple en cochant une case.",
+    "L’appel **ne vend rien** : votre médecin, votre livreur, l’administration."
+   ],
+   "titre": "L’appel reste permis si…"
+  },
+  {
+   "type": "fin",
+   "titre": "Envoyez-le à celui ou celle qui décroche toujours.",
+   "texte": "Signalez l’entreprise sur SignalConso, et le numéro au 33700."
+  }
+ ],
+ "legende": "Depuis le 11 août 2026, un professionnel ne peut plus vous démarcher par téléphone sans votre accord préalable.\n\nLa phrase à dire : « Quand et comment ai-je donné mon consentement ? » Puis raccrochez.\n\nEt si un contrat a été conclu après un appel illégal, il est nul.\n\nPensez à vos parents et grands-parents : ce sont souvent eux qu’on appelle.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F33267 (12/08/2026).",
+ "hashtags": [
+  "#demarchage",
+  "#arnaque",
+  "#droitsconso",
+  "#bloctel",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur l’interdiction du démarchage téléphonique sans consentement depuis le 11 août 2026.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F33267 (12/08/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33267"
+  }
+ ]
+}

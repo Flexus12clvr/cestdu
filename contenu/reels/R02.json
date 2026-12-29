@@ -1,0 +1,88 @@
+{
+ "id": "R02",
+ "sujet": "Dépôt de garantie : la majoration",
+ "rubrique": "logement",
+ "objectif": "portée",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-06-30",
+ "scenes": [
+  {
+   "type": "couverture",
+   "titre": "Votre proprio garde votre dépôt ?",
+   "libelle": "CHAQUE MOIS DE RETARD",
+   "montant": "+10 %",
+   "note": "du loyer hors charges, **en plus du dépôt**",
+   "duree": 3.6
+  },
+  {
+   "type": "bareme",
+   "titre": "Son délai pour rendre l’argent",
+   "lignes": [
+    [
+     "État des lieux conforme",
+     "1 mois"
+    ],
+    [
+     "Avec des différences",
+     "2 mois"
+    ]
+   ],
+   "duree": 4.4
+  },
+  {
+   "type": "bareme",
+   "titre": "Loyer de 650 € : le compteur tourne",
+   "lignes": [
+    [
+     "1 mois de retard",
+     "+65 €"
+    ],
+    [
+     "3 mois",
+     "+195 €"
+    ],
+    [
+     "6 mois",
+     "+390 €"
+    ]
+   ],
+   "duree": 5.5
+  },
+  {
+   "type": "texte",
+   "titre": "Le piège : votre nouvelle adresse.",
+   "texte": [
+    "Donnez-la **par écrit** en rendant les clés. Sans elle, pas de majoration."
+   ],
+   "duree": 4.6
+  },
+  {
+   "type": "texte",
+   "titre": "La lettre à copier est dans le carrousel.",
+   "texte": [
+    "Envoyez-le à quelqu’un qui déménage."
+   ],
+   "tampon": true,
+   "duree": 3.6,
+   "tampon_xy": [
+    760,
+    1420
+   ]
+  }
+ ],
+ "legende": "Le propriétaire a 1 mois pour rendre le dépôt de garantie si l’état des lieux de sortie est conforme, 2 mois s’il y a des différences. Après, chaque mois de retard commencé ajoute 10 % du loyer hors charges.\n\nLe réflexe : donner votre nouvelle adresse par écrit le jour où vous rendez les clés.\n\nEnvoyez-le à quelqu’un qui déménage bientôt.\n\nInformation générale, vérifiée le 29/12/2026. Source : Service Public, fiche F31269.",
+ "hashtags": [
+  "#depotdegarantie",
+  "#locataire",
+  "#location",
+  "#demenagement",
+  "#cestdu"
+ ],
+ "alt": "Vidéo : délais de restitution du dépôt de garantie et majoration de 10 % du loyer par mois de retard.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F31269",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31269"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "P05",
+ "sujet": "Vol retardé",
+ "rubrique": "transports",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "3 heures de retard à l’arrivée ? Passez à la caisse.",
+   "libelle": "INDEMNITÉ PAR PASSAGER",
+   "montant": "600 €",
+   "note": "maximum, **quel que soit le prix du billet**"
+  },
+  {
+   "type": "bareme",
+   "titre": "Le barème, par personne",
+   "lignes": [
+    [
+     "Vol de 1 500 km ou moins",
+     "250 €"
+    ],
+    [
+     "Plus de 1 500 km dans l’UE",
+     "400 €"
+    ],
+    [
+     "De 1 500 à 3 500 km hors UE",
+     "400 €"
+    ],
+    [
+     "Plus de 3 500 km hors UE",
+     "600 €"
+    ]
+   ],
+   "note": "Très long vol : la somme peut être réduite de moitié entre 3 et 4 h de retard."
+  },
+  {
+   "type": "etapes",
+   "titre": "Dans quel ordre s’y prendre",
+   "etapes": [
+    "Gardez la **carte d’embarquement** et notez l’heure d’arrivée.",
+    "Réclamez à la **compagnie**, par écrit.",
+    "Rien au bout de **2 mois** ? Saisissez gratuitement le médiateur Tourisme et Voyage.",
+    "Le tribunal vient après : la médiation est en principe **obligatoire avant**."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nLe vol [numéro] du [date] est arrivé avec [durée] de retard.\nJe demande l’indemnité prévue par l’article 7 du règlement (CE) n° 261/2004, soit [montant] € par passager, pour [nombre] passagers.\nMerci d’un versement en argent, pas en bon.\n[Nom, réservation]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Le retard vient de **circonstances extraordinaires** : météo dangereuse, fermeture de l’espace aérien…",
+    "Vous veniez de **hors UE** avec une compagnie non européenne.",
+    "Le vol date de **plus de 5 ans**."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Envoyez-le à votre compagnon de voyage.",
+   "texte": "Une nouvelle règle européenne s’appliquera à partir du 23 octobre 2027. D’ici là, ce barème reste valable."
+  }
+ ],
+ "legende": "Un billet à 39 € peut donner droit à 250 €. L’indemnité dépend de la distance, pas du prix payé.\n\nLe retard se compte à l’arrivée : 3 heures ou plus. Et elle est due par passager, enfants avec billet compris.\n\nVous pouvez réclamer vous-même, gratuitement. Les plateformes qui le font pour vous gardent une commission : à vous de voir si le temps gagné la vaut.\n\nQui a déjà dormi à l’aéroport ? Envoyez-lui ce feuillet.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public / justice.fr, vol retardé ; Règlement (CE) 261/2004 ; Règlement (UE) 2026/2202.",
+ "hashtags": [
+  "#volretarde",
+  "#voyage",
+  "#avion",
+  "#droitspassagers",
+  "#cestdu"
+ ],
+ "alt": "Carrousel avec le barème d’indemnisation des vols retardés : 250, 400 ou 600 euros par passager.",
+ "sources": [
+  {
+   "nom": "Service Public / justice.fr, vol retardé",
+   "url": "https://www.justice.fr/fiche/voyage-avion-vol-retarde"
+  },
+  {
+   "nom": "Règlement (CE) 261/2004",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32004R0261"
+  },
+  {
+   "nom": "Règlement (UE) 2026/2202",
+   "url": "https://eur-lex.europa.eu/eli/reg/2026/2202/oj"
+  }
+ ]
+}

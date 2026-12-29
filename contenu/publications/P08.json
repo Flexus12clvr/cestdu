@@ -1,0 +1,72 @@
+{
+ "id": "P08",
+ "sujet": "Fraude à la carte bancaire",
+ "rubrique": "argent",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-06-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Un paiement inconnu sur votre compte ? La banque rembourse.",
+   "libelle": "DÉLAI MAXIMUM DE LA BANQUE",
+   "montant": "1 jour",
+   "note": "ouvrable **après votre contestation**"
+  },
+  {
+   "type": "etapes",
+   "titre": "Les quatre gestes, dans l’ordre",
+   "etapes": [
+    "Faites **opposition** tout de suite.",
+    "Signalez la fraude sur **Perceval**, via service-public.gouv.fr.",
+    "**Contestez** le paiement auprès de la banque, récépissé joint.",
+    "Refus ? Écrivez au **médiateur bancaire**, c’est gratuit."
+   ]
+  },
+  {
+   "type": "texte",
+   "titre": "Elle doit aussi rendre les agios.",
+   "texte": [
+    "Toutes les sommes débitées, **plus les frais** causés par la fraude.",
+    "Et elle ne peut pas exiger que vous **portiez plainte** avant d’étudier votre demande."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nJe conteste l’opération de [montant] € du [date], que je n’ai pas autorisée. J’ai fait opposition le [date].\nJe demande son remboursement immédiat, frais compris, conformément à l’article L133-18 du Code monétaire et financier.\n[Nom, n° de dossier]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Le paiement date de **plus de 13 mois**, ou de 70 jours s’il a eu lieu hors Espace économique européen.",
+    "Vous avez fait **opposition trop tard**.",
+    "La banque **prouve** une négligence grave, comme un code confié à quelqu’un."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Un feuillet à garder. Vous le chercherez un dimanche soir.",
+   "texte": "Votre banque ne vous demandera jamais un code par téléphone. Raccrochez."
+  }
+ ],
+ "legende": "Un paiement que vous ne reconnaissez pas ? La banque doit rembourser immédiatement, au plus tard à la fin du premier jour ouvrable après votre contestation.\n\nL’ordre compte : opposition, signalement Perceval, contestation écrite.\n\nCe feuillet concerne une carte encore en votre possession, utilisée à distance. Pour une carte volée, les règles diffèrent un peu.\n\nEnregistrez-le maintenant : le jour où ça arrive, on ne réfléchit pas bien.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F35460 ; INC, utilisation frauduleuse de la carte.",
+ "hashtags": [
+  "#fraudebancaire",
+  "#cartebancaire",
+  "#banque",
+  "#arnaque",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur les démarches et le remboursement en cas de fraude à la carte bancaire.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F35460",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35460/0_0_0"
+  },
+  {
+   "nom": "INC, utilisation frauduleuse de la carte",
+   "url": "https://www.inc-conso.fr/content/banque/que-faire-en-cas-dutilisation-frauduleuse-de-votre-carte-bancaire"
+  }
+ ]
+}

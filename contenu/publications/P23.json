@@ -1,0 +1,87 @@
+{
+ "id": "P23",
+ "sujet": "Assurance vie d’un proche décédé",
+ "rubrique": "argent",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-10-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Un proche vous a peut‑être désigné sans le dire.",
+   "libelle": "POUR LE SAVOIR",
+   "montant": "0 €",
+   "note": "la recherche d’assurance vie est **gratuite**"
+  },
+  {
+   "type": "texte",
+   "titre": "On peut être bénéficiaire sans être de la famille.",
+   "texte": [
+    "Un filleul, une voisine, un ami : l’assuré choisit **qui il veut**.",
+    "Et personne n’est obligé de vous l’avoir annoncé."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Une seule demande suffit",
+   "etapes": [
+    "Munissez-vous de l’**acte de décès**.",
+    "Remplissez la demande sur le site de l’**Agira**, ou par courrier.",
+    "Sous **15 jours**, l’Agira prévient tous les assureurs.",
+    "Si un contrat est à votre nom, l’assureur a **1 mois** pour vous le dire."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Décès récent ou ancien ?",
+   "lignes": [
+    [
+     "L’assureur le sait depuis **moins de 10 ans**",
+     "Agira"
+    ],
+    [
+     "Depuis **plus de 10 ans**",
+     "Ciclade"
+    ]
+   ],
+   "note": "Après 10 ans, l’argent part à la Caisse des Dépôts. Le service pour le chercher est Ciclade."
+  },
+  {
+   "type": "texte",
+   "titre": "Et une fois le dossier complet ?",
+   "texte": [
+    "L’assureur a **1 mois** pour verser le capital.",
+    "S’il traîne, la somme produit des **intérêts** : le double du taux légal pendant 2 mois, puis le triple."
+   ]
+  },
+  {
+   "type": "pasdu",
+   "titre": "Pas de réponse ? C’est que…",
+   "cas": [
+    "Aucun contrat ne vous **désigne** : l’assureur n’écrit qu’aux bénéficiaires.",
+    "Il s’agit d’un simple **compte bancaire** : c’est le notaire qui le recherche.",
+    "Votre demande était **incomplète** : vérifiez l’acte de décès joint."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Envoyez-le à quelqu’un qui a perdu un proche. Avec tact.",
+   "texte": "Personne ne doit vous demander d’argent pour cette recherche."
+  }
+ ],
+ "legende": "Assurance vie d’un proche décédé : une demande gratuite à l’Agira interroge tous les assureurs.\n\nPas besoin d’être de la famille ni d’avoir une preuve. Il faut l’acte de décès, et un peu de patience : 15 jours pour prévenir les assureurs, puis 1 mois pour vous écrire si un contrat vous désigne.\n\nSans réponse, c’est en général qu’aucun contrat n’est à votre nom.\n\nPartagez-le avec délicatesse.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F15269 (08/10/2026).",
+ "hashtags": [
+  "#assurancevie",
+  "#succession",
+  "#heritage",
+  "#agira",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur la recherche gratuite d’une assurance vie auprès de l’Agira après un décès.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F15269 (08/10/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15269"
+  }
+ ]
+}

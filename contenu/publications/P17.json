@@ -1,0 +1,94 @@
+{
+ "id": "P17",
+ "sujet": "Heures supplémentaires impayées",
+ "rubrique": "argent",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-07-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Des heures sup jamais payées ? Remontez le temps.",
+   "libelle": "POUR LES RÉCLAMER",
+   "montant": "3 ans",
+   "note": "de rappel de salaire **possibles**"
+  },
+  {
+   "type": "bareme",
+   "titre": "Ce qu’elles valent en plus",
+   "lignes": [
+    [
+     "De la 36e à la 43e heure",
+     "+25 %"
+    ],
+    [
+     "À partir de la 44e heure",
+     "+50 %"
+    ]
+   ],
+   "note": "Un accord d’entreprise ou de branche peut prévoir un autre taux, jamais moins de 10 %."
+  },
+  {
+   "type": "bareme",
+   "titre": "Exemple à 13 € brut de l’heure",
+   "lignes": [
+    [
+     "1 heure à +25 %",
+     "16,25 €"
+    ],
+    [
+     "2 heures par semaine, 45 semaines",
+     "1 462,50 €"
+    ]
+   ],
+   "note": "Calcul brut, avant cotisations."
+  },
+  {
+   "type": "etapes",
+   "titre": "Construire votre dossier",
+   "etapes": [
+    "**Reconstituez** vos horaires, semaine par semaine.",
+    "Rassemblez les **traces** : mails, plannings, badge, messages.",
+    "**Écrivez** à l’employeur, chiffres à l’appui.",
+    "Sans accord : le conseil de **prud’hommes**."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nDu [date] au [date], j’ai effectué [nombre] heures supplémentaires qui n’apparaissent pas sur mes fiches de paie. Le détail par semaine est joint.\nJe vous demande de les régulariser avec les majorations applicables sur ma prochaine paie.\n[Nom]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Vous êtes au **forfait jours** : le décompte est différent.",
+    "Elles ont été compensées par un **repos** équivalent, majoration comprise.",
+    "Vous les avez faites **sans que l’employeur le demande ni le sache**."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Notez vos heures dès cette semaine.",
+   "texte": "Un simple carnet daté, tenu au jour le jour, vaut mieux qu’un souvenir."
+  }
+ ],
+ "legende": "Heures supplémentaires non payées : vous pouvez réclamer jusqu’à 3 ans de rappel de salaire.\n\nSans accord particulier, les 8 premières heures de la semaine au-delà de 35 h sont majorées de 25 %, les suivantes de 50 %.\n\nCe qui fait la différence : un relevé précis, semaine par semaine.\n\nEnvoyez-le à la personne qui finit toujours tard « pour rendre service ».\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F2391 (11/12/2026) ; Service Public, fiche F86 (30/01/2026).",
+ "hashtags": [
+  "#heuressupplementaires",
+  "#salaire",
+  "#salarie",
+  "#droitdutravail",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur les heures supplémentaires impayées : majorations de 25 et 50 % et délai de trois ans.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F2391 (11/12/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2391"
+  },
+  {
+   "nom": "Service Public, fiche F86 (30/01/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F86"
+  }
+ ]
+}

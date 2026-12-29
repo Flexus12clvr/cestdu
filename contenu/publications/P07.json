@@ -1,0 +1,74 @@
+{
+ "id": "P07",
+ "sujet": "Comptes oubliés Ciclade",
+ "rubrique": "argent",
+ "objectif": "partages",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-04-15",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Un vieux livret oublié dort peut-être à votre nom.",
+   "libelle": "SOMME RENDUE EN MOYENNE",
+   "montant": "943 €",
+   "note": "par dossier, **en 2025**"
+  },
+  {
+   "type": "texte",
+   "titre": "L’État garde la trace. Pas vous.",
+   "texte": [
+    "Livret d’enfance, compte d’une ancienne banque, assurance vie d’un proche : après une longue inactivité, l’argent part à la **Caisse des Dépôts**.",
+    "En 2025, elle a rendu **164,4 millions d’euros**."
+   ]
+  },
+  {
+   "type": "etapes",
+   "titre": "Vérifier prend quelques minutes",
+   "etapes": [
+    "Allez sur **ciclade.fr**, le site officiel.",
+    "Entrez nom, prénoms, date de naissance. Essayez aussi le **nom de naissance**.",
+    "Refaites la recherche pour un **proche décédé** dont vous êtes l’héritier.",
+    "Une piste ? Créez votre dossier en ligne."
+   ]
+  },
+  {
+   "type": "texte",
+   "titre": "Quelqu’un vous demande de payer ? Fuyez.",
+   "texte": [
+    "La recherche et la restitution sont **100 % gratuites**.",
+    "Un « cabinet » qui vous réclame des frais d’avance pour débloquer un compte oublié, c’est un signal d’arnaque."
+   ]
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Le compte est inactif **depuis peu** : l’argent est encore à la banque, demandez-lui.",
+    "Trop de temps a passé : au bout de **30 ans** en général, la somme revient à l’État."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Envoyez-le à vos parents. Eux ont eu plus de livrets.",
+   "texte": "89 millions d’euros sont revenus définitivement à l’État en 2025, faute de demande."
+  }
+ ],
+ "legende": "943 € : c’est la somme moyenne rendue par dossier en 2025 aux personnes qui ont pensé à chercher.\n\nCiclade est le service gratuit de la Caisse des Dépôts pour retrouver un compte, un livret ou une assurance vie oubliés, à votre nom ou à celui d’un proche décédé.\n\nCherchez, puis dites-nous en commentaire si vous avez trouvé quelque chose. Sans donner de montant ni d’information personnelle.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Banque des Territoires, bilan Ciclade 2025 (17/03/2026) ; Service officiel Ciclade.",
+ "hashtags": [
+  "#ciclade",
+  "#argentoublie",
+  "#epargne",
+  "#heritage",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur Ciclade, le service gratuit pour retrouver un compte ou une assurance vie oubliés.",
+ "sources": [
+  {
+   "nom": "Banque des Territoires, bilan Ciclade 2025 (17/03/2026)",
+   "url": "https://www.banquedesterritoires.fr/comptes-et-contrats-inactifs-ciclade-restitue-164-millions-deuros-aux-beneficiaires-en-2025"
+  },
+  {
+   "nom": "Service officiel Ciclade",
+   "url": "https://ciclade.caissedesdepots.fr"
+  }
+ ]
+}

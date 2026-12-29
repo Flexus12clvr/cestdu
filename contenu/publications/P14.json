@@ -1,0 +1,87 @@
+{
+ "id": "P14",
+ "sujet": "Solde de tout compte",
+ "rubrique": "argent",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-07-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Vous quittez votre emploi ? Ne signez pas trop vite.",
+   "libelle": "POUR CONTESTER APRÈS SIGNATURE",
+   "montant": "6 mois",
+   "note": "ensuite, les sommes du reçu sont **acquises à l’employeur**"
+  },
+  {
+   "type": "texte",
+   "titre": "Signer n’est pas obligatoire.",
+   "texte": [
+    "L’employeur doit vous payer **même si vous refusez de signer** le reçu.",
+    "Sans signature, le reçu ne prouve pas que vous avez été payé."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Le temps pour réclamer",
+   "lignes": [
+    [
+     "Reçu **signé**, sommes indiquées",
+     "6 mois"
+    ],
+    [
+     "**Salaire** non payé, reçu non signé ou contesté à temps",
+     "3 ans"
+    ],
+    [
+     "**Frais** professionnels, même cas",
+     "2 ans"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "type": "etapes",
+   "titre": "À vérifier ligne par ligne",
+   "etapes": [
+    "Le **salaire** du dernier mois, heures supplémentaires comprises.",
+    "Les **congés payés** non pris.",
+    "Les **primes** et l’indemnité de fin de contrat, selon votre cas."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "La lettre à copier",
+   "texte": "Bonjour,\nJe conteste le reçu pour solde de tout compte signé le [date].\nLes sommes suivantes manquent ou sont inexactes : [détail].\nJe dénonce ce reçu (article L1234-20 du Code du travail) et vous demande de régulariser sous 15 jours.\n[Nom]"
+  },
+  {
+   "type": "pasdu",
+   "titre": "Attention, si…",
+   "cas": [
+    "Vous avez signé il y a **plus de 6 mois** : les sommes du reçu ne se discutent plus.",
+    "Une somme **n’apparaît pas** sur le reçu : elle reste réclamable, dans les délais normaux.",
+    "L’employeur ne vous l’envoie pas : il doit seulement le **tenir à disposition**."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "À garder pour le jour du départ.",
+   "texte": "Envoyez la contestation en recommandé. L’inspection du travail et les syndicats renseignent gratuitement."
+  }
+ ],
+ "legende": "Solde de tout compte : vous n’êtes pas obligé de le signer, et l’employeur doit vous payer quand même.\n\nSi vous signez, vous avez 6 mois pour contester les sommes qui y figurent. Passé ce délai, c’est terminé pour ces sommes.\n\nAvant de signer, comparez avec vos fiches de paie : dernier mois, congés non pris, primes.\n\nEnregistrez-le, même si vous êtes bien dans votre poste.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F86 (30/01/2026).",
+ "hashtags": [
+  "#soldedetoutcompte",
+  "#salarie",
+  "#demission",
+  "#droitdutravail",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur le reçu pour solde de tout compte : signature facultative et délai de contestation de six mois.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F86 (30/01/2026)",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F86"
+  }
+ ]
+}

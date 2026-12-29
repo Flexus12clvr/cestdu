@@ -1,0 +1,81 @@
+{
+ "id": "P03",
+ "sujet": "Rétractation 14 jours",
+ "rubrique": "achats",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-06-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Vous regrettez un achat en ligne ? Rendez-le.",
+   "libelle": "DÉLAI POUR CHANGER D’AVIS",
+   "montant": "14 jours",
+   "note": "après la livraison, **sans donner de raison**"
+  },
+  {
+   "type": "texte",
+   "titre": "On vous rembourse aussi la livraison.",
+   "texte": [
+    "Le vendeur rend **toutes les sommes versées**, frais de livraison standard compris.",
+    "Et par le **même moyen de paiement**. Un avoir ? Seulement si vous l’acceptez."
+   ]
+  },
+  {
+   "type": "bareme",
+   "titre": "Il tarde à rembourser ? La note grimpe.",
+   "lignes": [
+    [
+     "10 à 20 jours de retard",
+     "+5 %"
+    ],
+    [
+     "20 à 30 jours",
+     "+10 %"
+    ],
+    [
+     "30 à 60 jours",
+     "+20 %"
+    ],
+    [
+     "60 à 90 jours",
+     "+50 %"
+    ]
+   ],
+   "note": "Le vendeur a 14 jours, mais peut attendre le colis ou sa preuve d’envoi."
+  },
+  {
+   "type": "lettre",
+   "titre": "Le message à copier",
+   "texte": "Bonjour,\nJe me rétracte de ma commande n° [numéro], reçue le [date], conformément à l’article L221-18 du Code de la consommation.\nMerci de me rembourser la totalité, frais de livraison inclus, sous 14 jours et sur mon moyen de paiement d’origine.\n[Nom]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "L’article est **sur mesure** ou personnalisé.",
+    "Il est **périssable**, ou descellé alors que l’hygiène l’interdit.",
+    "C’est un **hôtel, un transport ou un spectacle** à date fixe."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Gardez-le pour votre prochain colis raté.",
+   "texte": "Le vendeur ne vous a pas parlé de ce droit ? Le délai est prolongé de 12 mois."
+  }
+ ],
+ "legende": "14 jours pour changer d’avis, sans vous justifier. Et le remboursement comprend la livraison standard.\n\nCe que beaucoup de sites oublient de dire : un avoir ne peut pas vous être imposé, et chaque retard de remboursement est majoré par la loi.\n\nLes frais de retour restent en général à votre charge, sauf si le vendeur les offre.\n\nQuel site vous a déjà imposé un avoir ? Racontez en commentaire.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, fiche F10485.",
+ "hashtags": [
+  "#retractation",
+  "#achatenligne",
+  "#remboursement",
+  "#droitsconso",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur le droit de rétractation de 14 jours et les majorations en cas de remboursement tardif.",
+ "sources": [
+  {
+   "nom": "Service Public, fiche F10485",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485"
+  }
+ ]
+}

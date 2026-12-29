@@ -1,0 +1,69 @@
+{
+ "id": "P16",
+ "sujet": "Résilier son assurance habitation",
+ "rubrique": "contrats",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-08-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Votre assurance habitation a plus d’un an ? Partez quand vous voulez.",
+   "libelle": "APRÈS LA PREMIÈRE ANNÉE",
+   "montant": "0 €",
+   "note": "de pénalité, **à tout moment et sans motif**"
+  },
+  {
+   "type": "etapes",
+   "titre": "Changer sans rester sans assurance",
+   "etapes": [
+    "**Comparez** à garanties égales : franchise, plafonds, dégât des eaux, vol.",
+    "Locataire : souscrivez **d’abord** le nouveau contrat. Le nouvel assureur résilie l’ancien pour vous.",
+    "Propriétaire : envoyez **vous-même** la demande.",
+    "L’ancien contrat s’arrête **1 mois** après réception."
+   ]
+  },
+  {
+   "type": "texte",
+   "titre": "L’argent payé d’avance vous revient.",
+   "texte": [
+    "L’assureur rembourse la part de cotisation **qui couvre la période après la résiliation**.",
+    "Il a **30 jours** pour le faire."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Propriétaire ? La lettre à copier",
+   "texte": "Bonjour,\nJe résilie mon contrat d’assurance habitation n° [numéro], souscrit depuis plus d’un an (article L113-15-2 du Code des assurances).\nMerci de me confirmer la date de fin, un mois après réception, et de me rembourser la cotisation trop versée.\n[Nom]"
+  },
+  {
+   "type": "pasdu",
+   "titre": "Attention, si…",
+   "cas": [
+    "Votre contrat a **moins d’un an** : il faut un motif, comme un déménagement.",
+    "Vous êtes **locataire** d’un logement vide ou meublé : ne restez jamais sans assurance, elle est obligatoire.",
+    "Vous arrêtez seulement de **payer** : ce n’est pas une résiliation, et la dette reste."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Sortez votre avis d’échéance. Comparez ce soir.",
+   "texte": "Notre conseil : notez le prix et la franchise actuels avant de demander un devis."
+  }
+ ],
+ "legende": "Assurance habitation : après un an de contrat, vous pouvez résilier à tout moment, sans motif et sans pénalité.\n\nLe contrat prend fin un mois après réception de la demande, et la cotisation payée d’avance est remboursée au prorata.\n\nSi vous êtes locataire, l’assurance est obligatoire : souscrivez la nouvelle avant de quitter l’ancienne.\n\nDepuis quand n’avez-vous pas comparé la vôtre ?\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public / justice.fr, assurance habitation.",
+ "hashtags": [
+  "#assurancehabitation",
+  "#resiliation",
+  "#budget",
+  "#economies",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur la résiliation d’une assurance habitation à tout moment après un an.",
+ "sources": [
+  {
+   "nom": "Service Public / justice.fr, assurance habitation",
+   "url": "https://www.justice.fr/fiche/assurance-habitation-resiliation-contrat"
+  }
+ ]
+}

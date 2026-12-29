@@ -1,0 +1,105 @@
+{
+ "id": "P22",
+ "sujet": "Quitter un forfait avec engagement",
+ "rubrique": "contrats",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-08-31",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Engagé 24 mois ? Au bout d’un an, vous pouvez partir.",
+   "libelle": "MENSUALITÉS RESTANTES À PAYER",
+   "montant": "0 €",
+   "note": "après le 12e mois, **sans téléphone subventionné**"
+  },
+  {
+   "type": "bareme",
+   "titre": "Partir d’un engagement de 24 mois",
+   "lignes": [
+    [
+     "**Avant** la fin du 12e mois",
+     "Selon le contrat"
+    ],
+    [
+     "**Après**, forfait seul ou box",
+     "0 €"
+    ],
+    [
+     "**Après**, avec téléphone subventionné",
+     "20 % maximum"
+    ]
+   ],
+   "note": "Règle en vigueur depuis le 1er janvier 2023. Des frais de résiliation, environ 50 €, peuvent s’ajouter s’ils sont prévus au contrat."
+  },
+  {
+   "type": "bareme",
+   "titre": "Exemple : 20 € par mois, il reste 10 mois",
+   "lignes": [
+    [
+     "Ce que vous craignez de payer",
+     "200 €"
+    ],
+    [
+     "Forfait seul",
+     "0 €"
+    ],
+    [
+     "Avec téléphone subventionné",
+     "40 € maximum"
+    ]
+   ],
+   "note": "Hors frais de résiliation prévus au contrat."
+  },
+  {
+   "type": "etapes",
+   "titre": "Garder votre numéro",
+   "etapes": [
+    "Appelez le **3179** depuis la ligne : vous recevez le code RIO.",
+    "Donnez-le au **nouvel opérateur**. Il résilie l’ancien contrat.",
+    "Ne résiliez **pas vous-même** : vous perdriez le numéro."
+   ]
+  },
+  {
+   "type": "texte",
+   "titre": "On change votre contrat sans vous ?",
+   "texte": [
+    "L’opérateur doit vous prévenir **au moins 1 mois avant**.",
+    "Vous refusez ? Vous pouvez partir **sans frais**, dans les **4 mois**."
+   ]
+  },
+  {
+   "type": "pasdu",
+   "titre": "Attention, si…",
+   "cas": [
+    "Vous avez un **crédit pour le téléphone** : il continue, à part du forfait.",
+    "Vous gardez la **box** : renvoyez-la, sinon elle vous sera facturée.",
+    "Vous quittez un **pack** : vérifiez chaque ligne, mobile et internet."
+   ]
+  },
+  {
+   "type": "fin",
+   "titre": "Cherchez votre date de fin d’engagement.",
+   "texte": "Elle figure sur la facture ou dans l’espace client. Mettez une alerte un mois avant."
+  }
+ ],
+ "legende": "Résilier un forfait avec engagement : une fois le 12e mois terminé, vous ne devez plus les mensualités restantes. Seule exception : si un téléphone subventionné était inclus, on peut vous demander 20 % au maximum de ce qui restait.\n\nDes frais de résiliation, environ 50 €, peuvent s’ajouter s’ils sont au contrat.\n\nBeaucoup de pages citent encore 25 % : c’était l’ancienne règle.\n\nEt si l’opérateur modifie votre contrat, vous pouvez partir sans frais dans les 4 mois.\n\nPour garder votre numéro, composez le 3179 et laissez le nouvel opérateur résilier à votre place.\n\nEnvoyez-le à quelqu’un qui se croit coincé jusqu’en 2028.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public / justice.fr, résiliation télécom.",
+ "hashtags": [
+  "#forfaitmobile",
+  "#resiliation",
+  "#internet",
+  "#budget",
+  "#cestdu"
+ ],
+ "alt": "Carrousel sur les frais de résiliation d’un forfait avec engagement après douze mois.",
+ "sources": [
+  {
+   "nom": "Service Public / justice.fr, résiliation télécom",
+   "url": "https://www.justice.fr/fiche/telephone-internet-television-resiliation-contrat"
+  },
+  {
+   "nom": "Arcep, résiliation du contrat",
+   "url": "https://www.arcep.fr/demarches-et-services/utilisateurs/quelles-sont-les-conditions-et-consequences-de-la-resiliation-du-contrat-par-le-consommateur.html"
+  }
+ ]
+}

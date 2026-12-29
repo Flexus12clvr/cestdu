@@ -1,0 +1,68 @@
+{
+ "id": "P10",
+ "sujet": "Résiliation en 3 clics",
+ "rubrique": "contrats",
+ "objectif": "enregistrements",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-06-30",
+ "diapos": [
+  {
+   "type": "couverture",
+   "titre": "Un abonnement se quitte en ligne. Sans recommandé.",
+   "libelle": "POUR RÉSILIER",
+   "montant": "3 clics",
+   "note": "si le contrat **peut se signer en ligne**"
+  },
+  {
+   "type": "etapes",
+   "titre": "Les trois clics prévus par la loi",
+   "etapes": [
+    "« **Résilier votre contrat** » : un bouton lisible et facile à trouver.",
+    "Une page **récapitulative** pour vérifier vos informations.",
+    "« **Notification de la résiliation** » : c’est envoyé."
+   ]
+  },
+  {
+   "type": "texte",
+   "titre": "Pas besoin de créer un compte.",
+   "texte": [
+    "L’accès à la résiliation **ne doit pas dépendre** d’un espace personnel.",
+    "Assurances et mutuelles proposées en ligne sont concernées aussi."
+   ]
+  },
+  {
+   "type": "lettre",
+   "titre": "Le bouton est introuvable ?",
+   "texte": "Bonjour,\nVotre site ne propose pas de résiliation en ligne accessible, alors que vos contrats peuvent être conclus par voie électronique (article L215-1-1 du Code de la consommation).\nVeuillez prendre acte de la résiliation de mon contrat n° [numéro] et me confirmer sa date d’effet.\n[Nom]"
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Vous êtes encore **engagé** : résilier est possible, mais des frais peuvent rester dus.",
+    "Un **préavis** est prévu : le contrat s’arrête après.",
+    "Vous supprimez seulement l’**application** : le contrat, lui, continue."
+   ],
+   "titre": "Attention, si…"
+  },
+  {
+   "type": "fin",
+   "titre": "Choisissez un abonnement. Résiliez-le ce soir.",
+   "texte": "Bouton caché ou absent ? Signalez-le sur SignalConso."
+  }
+ ],
+ "legende": "Salle de sport, box, streaming, assurance : si le contrat peut se signer en ligne, il doit pouvoir se résilier en ligne.\n\nTrois clics, sans recommandé et sans espace personnel obligatoire.\n\nAttention : résilier n’efface ni l’engagement ni le préavis. Vérifiez votre date avant.\n\nQuel abonnement oublié payez-vous encore ? Dites-le en commentaire.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public, résiliation en 3 clics.",
+ "hashtags": [
+  "#abonnement",
+  "#resiliation",
+  "#budget",
+  "#economies",
+  "#cestdu"
+ ],
+ "alt": "Carrousel expliquant la résiliation en trois clics des contrats pouvant être conclus en ligne.",
+ "sources": [
+  {
+   "nom": "Service Public, résiliation en 3 clics",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A16599"
+  }
+ ]
+}

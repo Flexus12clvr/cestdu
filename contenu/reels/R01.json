@@ -1,0 +1,87 @@
+{
+ "id": "R01",
+ "sujet": "Vol retardé : le barème",
+ "rubrique": "transports",
+ "objectif": "portée",
+ "verifie_le": "29/12/2026",
+ "a_revoir_le": "2027-09-30",
+ "scenes": [
+  {
+   "type": "couverture",
+   "titre": "Billet à 39 €. Retard de 3 h.",
+   "libelle": "ON VOUS DOIT",
+   "montant": "250 €",
+   "note": "par passager. **Et parfois plus.**",
+   "duree": 3.4
+  },
+  {
+   "type": "bareme",
+   "titre": "C’est la distance qui compte",
+   "lignes": [
+    [
+     "1 500 km ou moins",
+     "250 €"
+    ],
+    [
+     "Plus de 1 500 km dans l’UE",
+     "400 €"
+    ],
+    [
+     "1 500 à 3 500 km hors UE",
+     "400 €"
+    ],
+    [
+     "Plus de 3 500 km hors UE",
+     "600 €"
+    ]
+   ],
+   "duree": 7
+  },
+  {
+   "type": "pasdu",
+   "cas": [
+    "Météo dangereuse, espace aérien fermé.",
+    "Départ hors UE avec une compagnie non européenne."
+   ],
+   "duree": 5
+  },
+  {
+   "type": "etapes",
+   "titre": "À faire",
+   "etapes": [
+    "Garder la carte d’embarquement.",
+    "Écrire à la compagnie.",
+    "Sans réponse sous 2 mois : le médiateur, gratuit."
+   ],
+   "duree": 6
+  },
+  {
+   "type": "texte",
+   "titre": "Le message à copier est dans le carrousel.",
+   "texte": [
+    "Enregistrez, vous en aurez besoin à l’aéroport."
+   ],
+   "tampon": true,
+   "duree": 3.6,
+   "tampon_xy": [
+    760,
+    1420
+   ]
+  }
+ ],
+ "legende": "Vol retardé de 3 heures ou plus à l’arrivée ? L’indemnité dépend de la distance, pas du prix du billet : 250, 400 ou 600 € par passager.\n\nElle n’est pas due en cas de circonstances extraordinaires, comme une météo dangereuse. Vous pouvez réclamer vous-même, gratuitement, pendant 5 ans.\n\nEnvoyez-le à la personne avec qui vous partez.\n\nInformation générale, vérifiée le 29/12/2026. Sources : Service Public et règlement (CE) 261/2004.",
+ "hashtags": [
+  "#volretarde",
+  "#avion",
+  "#voyage",
+  "#droitspassagers",
+  "#cestdu"
+ ],
+ "alt": "Vidéo : barème d’indemnisation des vols retardés, de 250 à 600 euros par passager.",
+ "sources": [
+  {
+   "nom": "Service Public / justice.fr, vol retardé",
+   "url": "https://www.justice.fr/fiche/voyage-avion-vol-retarde"
+  }
+ ]
+}
