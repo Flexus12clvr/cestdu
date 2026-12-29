@@ -2,7 +2,7 @@
 Jamais testé en réel. La publication à l'heure prévue est faite par robot.py.
 
 Variables d'environnement (jamais dans un fichier du projet) :
-  CESTDU_IG_JETON                 jeton du compte professionnel, valable 60 jours
+  CESTDU_IG_JETON                 jeton du compte, « connexion unifiée » de Meta
   CESTDU_URL_MEDIAS               adresse https publique du dossier sorties/ (Instagram vient y chercher les fichiers)
   CESTDU_URL_VIDEOS               idem pour les .mp4 (facultatif : GitHub les sert avec un mauvais type, jsDelivr non)
 Usage : python moteur/publier.py P07 [--confirmer]"""
@@ -11,8 +11,9 @@ from datetime import date
 from commun import PUBS, RACINE, REELS, SORTIES, charger
 from controle import verifier
 
-API = os.environ.get("CESTDU_IG_API", "https://graph.instagram.com/v27.0")
+API = os.environ.get("CESTDU_IG_API", "https://graph.facebook.com/v27.0")
 PLAN = RACINE / "data/planning.csv"
+COMPTE = "cestdu.fr"
 
 class ErreurApi(Exception):
     def __init__(self, texte, code): super().__init__(texte); self.code = code
@@ -32,7 +33,11 @@ def appel(chemin, methode="POST", **p):
         raise ErreurApi(f"Instagram répond {e.code} : {e.read().decode('utf8', 'replace')[:400]}", e.code) from None
 
 def compte():
-    d = appel("me", "GET", fields="user_id,username"); return d["data"][0] if "data" in d else d
+    """Le compte de la page parmi ceux que le jeton autorise ; aucun autre ne peut recevoir une publication."""
+    vus = appel("me/assigned_instagram_accounts", "GET", fields="id,username")["data"]
+    for d in vus:
+        if d["username"] == COMPTE: return d
+    raise SystemExit(f"Le jeton donne accès à {[d['username'] for d in vus]}, pas à « {COMPTE} »")
 
 def deja_en_ligne(ig, legende):
     """Lien de la publication si la même légende est déjà sur le compte : évite un doublon après une panne."""
@@ -67,7 +72,7 @@ def main(i, confirmer):
     else: urls = [f"{os.environ.get('CESTDU_URL_VIDEOS', base).rstrip('/')}/reels/{i}.mp4"]
     if not confirmer:
         print("SIMULATION, rien n'est envoyé.\n" + "\n".join(urls) + "\n\n" + leg); return
-    ig = compte()["user_id"]
+    ig = compte()["id"]
     if lien := deja_en_ligne(ig, leg): noter(i, "publie", lien); print("Déjà en ligne, rien renvoyé :", lien); return
     if i[0] == "P":
         enfants = [image(ig, u, f'{c["alt"]} Image {n}.') for n, u in enumerate(urls, 1)]

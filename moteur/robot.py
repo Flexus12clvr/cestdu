@@ -6,7 +6,7 @@ from datetime import datetime, timedelta
 import publier
 from commun import SORTIES
 
-COMPTE, RETARD_MAX = "cestdu.fr", timedelta(hours=20)
+RETARD_MAX = timedelta(hours=20)
 
 def trier(lignes, maintenant):
     """(à publier, manqués). Au-delà de 20 h de retard on ne publie plus : deux contenus se suivraient de trop près."""
@@ -17,13 +17,15 @@ def verifier():
     j = os.environ.get("CESTDU_IG_JETON", "").strip()
     if not j: raise SystemExit("Secret CESTDU_IG_JETON absent ou vide : vérifier son nom exact dans GitHub")
     if len(j.split()) > 1 or not j.isascii(): raise SystemExit("Le secret contient autre chose que le jeton (espace, retour à la ligne ou accent)")
-    genre = ("jeton Facebook, il faut celui de la connexion Instagram" if j.startswith("EAA") else "chiffres seulement : c'est un identifiant" if j.isdigit()
-             else "clé secrète de l'application, pas un jeton" if len(j) == 32 and all(x in "0123456789abcdef" for x in j.lower())
-             else "" if j.startswith("IG") and len(j) > 100 else "jeton Instagram incomplet" if j.startswith("IG") else "ne commence pas par IG")
-    if genre: raise SystemExit(f"Mauvaise valeur dans CESTDU_IG_JETON : {genre}")
-    nom = publier.compte()["username"]
-    if nom != COMPTE: raise SystemExit(f"Le jeton appartient à « {nom} », pas à « {COMPTE} »")
-    print("Jeton valide, compte", nom); base = os.environ["CESTDU_URL_MEDIAS"].rstrip("/"); videos = os.environ.get("CESTDU_URL_VIDEOS", base).rstrip("/"); ko = 0
+    ig = publier.compte()["id"]
+    publier.appel(f"{ig}/content_publishing_limit", "GET"); publier.appel(f"{ig}/media", "GET", fields="caption,permalink", limit=1)
+    bilan = f"compte {publier.COMPTE} relié, publication autorisée"
+    try:
+        d = publier.appel("debug_token", "GET", input_token=j)["data"]
+        if "instagram_content_publish" not in d.get("scopes", ["instagram_content_publish"]): raise SystemExit("Il manque l'autorisation instagram_content_publish")
+        bilan += ", jeton " + (f"valable jusqu'au {datetime.fromtimestamp(d['expires_at']):%d/%m/%Y}" if d.get("expires_at") else "sans date de fin")
+    except publier.ErreurApi: bilan += ", échéance du jeton inconnue"
+    base = os.environ["CESTDU_URL_MEDIAS"].rstrip("/"); videos = os.environ.get("CESTDU_URL_VIDEOS", base).rstrip("/"); ko = 0
     fichiers = [f for m in ("carrousels/P*/*.jpg", "reels/*.mp4", "reels/*.jpg") for f in sorted(SORTIES.glob(m))]
     for f in fichiers:
         u = f"{videos if f.suffix == '.mp4' else base}/{f.relative_to(SORTIES).as_posix()}"
@@ -31,7 +33,7 @@ def verifier():
             with urllib.request.urlopen(urllib.request.Request(u, method="HEAD"), timeout=30) as r: genre = r.headers.get("Content-Type", "")
         except OSError as e: genre = str(e)
         if not genre.startswith("image/jpeg" if f.suffix == ".jpg" else "video/mp4"): ko += 1; print("KO", u, genre)
-    print(len(fichiers) - ko, "fichiers accessibles sur", len(fichiers)); sys.exit(ko > 0)
+    print(f"::{'error' if ko else 'notice'}::{bilan}, {len(fichiers) - ko} fichiers accessibles sur {len(fichiers)}"); sys.exit(ko > 0)
 
 def main():
     from zoneinfo import ZoneInfo
@@ -41,7 +43,6 @@ def main():
     if not actif: return
     for i in manques: publier.noter(i, "manque")
     for i in a_publier[:1]:
-        if publier.compte()["username"] != COMPTE: raise SystemExit("Mauvais compte, rien n'est envoyé")
         publier.main(i, True)
     if manques: raise SystemExit(f"Non publiés, à replacer dans le planning : {manques}")  # l'échec déclenche un e-mail de GitHub
 
