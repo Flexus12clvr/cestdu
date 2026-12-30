@@ -1,7 +1,7 @@
 name: Publier
 on:
   schedule:
-    - cron: "7,22,37,52 10-20 * * *"   # heure UTC ; robot.py compare avec l'heure de Paris
+    - cron: "9,24,39,54 10-20 * * *"   # heure UTC ; robot.py compare avec l'heure de Paris
   push:   # tout changement du robot lance une vérification, jamais une publication
     branches: [main]
     paths: ["moteur/**", ".github/workflows/publier.yml"]
